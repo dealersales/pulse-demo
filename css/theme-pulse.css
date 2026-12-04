@@ -1,0 +1,929 @@
+/* ==========================================================================
+   Dealer Template — Pulse Version 1
+   A third DSC dealer template, visually distinct from Parkside and Prestige:
+   dark shell, electric-blue accent, heavy geometric sans, dashboard-like
+   filter bars. Loaded after css/style.css and the compiled Bootstrap.
+   Palette: ink #14161a / panel #1b1e24 / navy #2f3d90 / blue #1199e0
+   Type: Montserrat (400/600/800)
+   --------------------------------------------------------------------------
+   Version 1 is frozen once a dealer has been shown it. Design changes a
+   dealer would notice become Pulse Version 2, not edits in this file.
+   ========================================================================== */
+
+/* --- Fonts ---------------------------------------------------------------- */
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(../assets/fonts/montserrat-400-latin.woff2) format("woff2");
+}
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url(../assets/fonts/montserrat-600-latin.woff2) format("woff2");
+}
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url(../assets/fonts/montserrat-800-latin.woff2) format("woff2");
+}
+
+/* --- Tokens --------------------------------------------------------------- */
+:root,
+[data-bs-theme=light],
+[data-bs-theme=dark] {
+    --pl-ink: #14161a;
+    --pl-ink-2: #1b1e24;
+    --pl-ink-3: #23272e;
+    --pl-ink-4: #2b3038;
+    --pl-white: #f7f9fc;
+    --pl-paper: #eef2f7;
+    --pl-muted: #99a3b2;
+    --pl-line: rgba(255, 255, 255, .10);
+    --pl-line-strong: rgba(255, 255, 255, .18);
+    --pl-navy: #2f3d90;
+    --pl-navy-d: #25306f;
+    --pl-blue: #1199e0;
+    --pl-blue-lt: #4bb8ee;
+    --pl-blue-d: #0d7fbd;
+    --pl-red: #f82d22;
+    --pl-green: #25d366;
+    --pl-display: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --pl-body: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+    --bs-primary: #1199e0;
+    --bs-primary-rgb: 17, 153, 224;
+    --bs-secondary: #2f3d90;
+    --bs-secondary-rgb: 47, 61, 144;
+    --bs-tertiary: #99a3b2;
+    --bs-tertiary-rgb: 153, 163, 178;
+    --bs-body-bg: #f7f9fc;
+    --bs-body-bg-rgb: 247, 249, 252;
+    --bs-body-color: #14161a;
+    --bs-emphasis-color: #14161a;
+    --bs-secondary-bg: #eef2f7;
+    --bs-tertiary-bg: #eef2f7;
+    --bs-border-color: rgba(20, 22, 26, .12);
+    --bs-border-radius: 4px;
+    --bs-border-radius-sm: 3px;
+    --bs-border-radius-lg: 6px;
+    --bs-border-radius-xl: 8px;
+    --bs-border-radius-pill: 4px;
+    --bs-link-color: #0d7fbd;
+    --bs-link-hover-color: #2f3d90;
+    --bs-link-color-rgb: 13, 127, 189;
+    --bs-link-hover-color-rgb: 47, 61, 144;
+    --swiper-theme-color: #1199e0 !important;
+    --swiper-navigation-color: #fff !important;
+}
+
+/* --- Base ----------------------------------------------------------------- */
+html {
+    background: var(--pl-paper);
+    font-size: 15px;
+    scroll-behavior: smooth;
+}
+
+body,
+body.fixed-header {
+    background: var(--pl-paper);
+    color: #14161a;
+    font-family: var(--pl-body);
+    font-weight: 400;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: var(--pl-display);
+    font-weight: 800;
+    letter-spacing: -.015em;
+    line-height: 1.12;
+    color: var(--pl-ink);
+}
+
+h1, .h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); }
+h2, .h2 { font-size: clamp(1.6rem, 3vw, 2.35rem); }
+.fs-1 { font-size: clamp(1.7rem, 3.2vw, 2.5rem) !important; }
+
+.lead { font-weight: 400; line-height: 1.65; }
+p { text-wrap: pretty; }
+strong, b { font-weight: 800; }
+
+a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+.eyebrow {
+    display: block;
+    font-size: .74rem;
+    font-weight: 800;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--pl-blue);
+    margin-bottom: .6rem;
+}
+
+/* Light content bands sit inside the dark shell */
+.pl-light { background: var(--pl-paper); color: #14161a; }
+.pl-light h2, .pl-light h3, .pl-light .h2, .pl-light .h3 { color: var(--pl-ink); }
+
+/* --- Buttons -------------------------------------------------------------- */
+.btn {
+    --bs-btn-border-radius: 4px;
+    font-family: var(--pl-display);
+    font-weight: 800;
+    font-size: .78rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: .95rem 1.6rem;
+    border-radius: 4px;
+    transition: background-color .18s ease, color .18s ease, border-color .18s ease, transform .18s ease;
+}
+.btn:active { transform: translateY(1px); }
+.btn-lg { padding: 1.1rem 2rem; font-size: .84rem; }
+.btn-sm { padding: .6rem 1rem; font-size: .72rem; }
+
+.btn-primary,
+.btn-secondary {
+    --bs-btn-bg: var(--pl-blue);
+    --bs-btn-border-color: var(--pl-blue);
+    --bs-btn-color: #fff;
+    --bs-btn-hover-bg: #0d7fbd;
+    --bs-btn-hover-border-color: #0d7fbd;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-bg: #0a6b9f;
+    --bs-btn-active-border-color: #0a6b9f;
+    --bs-btn-focus-shadow-rgb: 17, 153, 224;
+}
+
+.btn-outline-light,
+.btn-outline-secondary {
+    --bs-btn-color: #fff;
+    --bs-btn-border-color: rgba(255, 255, 255, .34);
+    --bs-btn-hover-bg: #fff;
+    --bs-btn-hover-border-color: #fff;
+    --bs-btn-hover-color: #14161a;
+    --bs-btn-active-bg: #fff;
+    --bs-btn-active-color: #14161a;
+}
+
+.btn-black,
+.btn-dark {
+    --bs-btn-bg: #14161a;
+    --bs-btn-border-color: #14161a;
+    --bs-btn-color: #fff;
+    --bs-btn-hover-bg: #2b3038;
+    --bs-btn-hover-border-color: #2b3038;
+    --bs-btn-hover-color: #fff;
+}
+
+/* White button used on dark bands */
+.pl-btn-white {
+    background: #fff;
+    border: 1px solid #fff;
+    color: var(--pl-ink);
+}
+.pl-btn-white:hover, .pl-btn-white:focus {
+    background: var(--pl-blue);
+    border-color: var(--pl-blue);
+    color: #fff;
+}
+
+.btn-whatsapp { background: var(--pl-green); border-color: var(--pl-green); color: #06281a; }
+.btn-whatsapp:hover { background: #1fbe5b; border-color: #1fbe5b; color: #06281a; }
+.btn-facebook { background: #1877f2; border-color: #1877f2; color: #fff; }
+.btn-instagram { background: #d62976; border-color: #d62976; color: #fff; }
+.btn-tiktok { background: #111; border-color: #111; color: #fff; }
+.btn-icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; }
+
+/* --- Header --------------------------------------------------------------- */
+.header-c {
+    background: var(--pl-ink);
+    border-bottom: 1px solid var(--pl-line);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .28);
+}
+.header-c .container { min-height: 84px; }
+.header-c a { color: rgba(255, 255, 255, .82); text-decoration: none; }
+.header-c a:hover { color: #fff; }
+.header-c .logo img { height: 42px; width: auto; display: block; }
+.header-c .header-info .text-white { color: #fff !important; }
+.header-c .header-info small { color: rgba(255, 255, 255, .6); }
+.header-c .header-info i.text-secondary,
+.header-c .header-info i { color: var(--pl-blue) !important; }
+.header-c .vr { background: rgba(255, 255, 255, .18); opacity: 1; }
+
+/* Desktop nav sits on its own strip under the logo bar */
+.header-c #nav > .navbar {
+    background: var(--pl-navy);
+    border-top: 1px solid rgba(255, 255, 255, .08);
+}
+.header-c .navbar .nav-link {
+    color: rgba(255, 255, 255, .88);
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    padding: 1rem .95rem;
+    position: relative;
+}
+.header-c .navbar .nav-link:hover,
+.header-c .navbar .nav-link.active,
+.header-c .navbar .nav-link[aria-current] { color: #fff; }
+.header-c .navbar .nav-link:after {
+    content: "";
+    position: absolute;
+    left: .95rem; right: .95rem; bottom: .55rem;
+    height: 2px;
+    background: var(--pl-blue);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .22s ease;
+}
+.header-c .navbar .nav-link:hover:after,
+.header-c .navbar .nav-link.active:after { transform: scaleX(1); }
+
+#details-bar-mobile { background: var(--pl-navy) !important; border-top: 0 !important; }
+#details-bar-mobile a { color: #fff; }
+
+/* Offcanvas (mobile menu / mobile search) */
+.offcanvas { --bs-offcanvas-bg: var(--pl-ink); --bs-offcanvas-color: #fff; }
+.offcanvas-header { background: var(--pl-navy); color: #fff; }
+.offcanvas-header .offcanvas-title { color: #fff; font-weight: 800; letter-spacing: .04em; }
+.offcanvas-body { background: var(--pl-ink); }
+.offcanvas-body .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, .85);
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    font-size: .85rem;
+    padding: .9rem .25rem;
+    border-bottom: 1px solid var(--pl-line);
+}
+.offcanvas-body .navbar-nav .nav-link.active { color: var(--pl-blue-lt); }
+
+/* --- Forms ---------------------------------------------------------------- */
+.form-label {
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #5d6675;
+    margin-bottom: .35rem;
+}
+.form-control, .form-select {
+    border-radius: 4px;
+    border: 1px solid rgba(20, 22, 26, .16);
+    background-color: #fff;
+    color: #14161a;
+    font-family: var(--pl-body);
+    font-size: .95rem;
+    font-weight: 600;
+    padding: .8rem .9rem;
+    min-height: 50px;
+}
+.form-control:focus, .form-select:focus {
+    border-color: var(--pl-blue);
+    box-shadow: 0 0 0 3px rgba(17, 153, 224, .20);
+}
+textarea.form-control { min-height: 140px; }
+.form-check-input:checked { background-color: var(--pl-blue); border-color: var(--pl-blue); }
+
+/* --- Hero ----------------------------------------------------------------- */
+.hero-3 {
+    position: relative;
+    background: var(--pl-ink) !important;
+    padding: 0 !important;
+    min-height: clamp(520px, 72vh, 760px);
+    display: flex;
+    align-items: flex-end;
+    isolation: isolate;
+}
+.hero-3 #hero {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center 55%;
+    opacity: .85;
+}
+.hero-3 #hero:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(180deg, rgba(20, 22, 26, .82) 0%, rgba(20, 22, 26, .45) 38%, rgba(20, 22, 26, .92) 100%),
+        radial-gradient(110% 80% at 78% 18%, rgba(47, 61, 144, .45) 0%, transparent 62%);
+}
+.hero-3 .caption {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    padding: clamp(2.4rem, 6vw, 4.6rem) 0 0;
+    text-align: left;
+}
+.hero-3 .caption h1 {
+    color: #fff;
+    font-size: clamp(2.3rem, 5.2vw, 4.1rem);
+    line-height: 1.03;
+    letter-spacing: -.025em;
+    text-transform: uppercase;
+    margin-bottom: .9rem;
+    text-wrap: balance;
+}
+.hero-3 .caption h1 .pl-em { color: var(--pl-blue-lt); }
+.hero-3 .caption p {
+    color: rgba(255, 255, 255, .78);
+    font-size: clamp(1rem, 1.4vw, 1.12rem);
+    max-width: 52ch;
+}
+.hero-3 #hero-search { padding-bottom: clamp(1.6rem, 3vw, 2.4rem); }
+
+/* Trust strip under the hero */
+.pl-trust {
+    background: var(--pl-ink-2);
+    border-top: 1px solid var(--pl-line);
+    border-bottom: 1px solid var(--pl-line);
+}
+.pl-trust .container { display: grid; grid-template-columns: repeat(4, 1fr); }
+.pl-trust .pl-trust-item {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    padding: 1.15rem .4rem;
+    border-right: 1px solid var(--pl-line);
+    color: rgba(255, 255, 255, .8);
+    font-size: .82rem;
+    font-weight: 600;
+    letter-spacing: .02em;
+}
+.pl-trust .pl-trust-item:last-child { border-right: 0; }
+.pl-trust i { color: var(--pl-blue); font-size: 1.1rem; }
+@media (max-width: 767.98px) {
+    .pl-trust .container { grid-template-columns: repeat(2, 1fr); }
+    .pl-trust .pl-trust-item:nth-child(2n) { border-right: 0; }
+    .pl-trust .pl-trust-item:nth-child(-n+2) { border-bottom: 1px solid var(--pl-line); }
+}
+
+/* --- Search panel --------------------------------------------------------- */
+#quickSearch .card,
+.pl-search {
+    background: var(--pl-ink-2);
+    border: 1px solid var(--pl-line-strong);
+    border-radius: 6px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
+    color: #fff;
+}
+#quickSearch .card-body { padding: 1.15rem; }
+#quickSearch .h5 {
+    color: #fff;
+    font-size: .95rem;
+    font-weight: 800;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+#quickSearch .form-select,
+.pl-search .form-select,
+.pl-search .form-control {
+    background-color: var(--pl-ink-3);
+    border: 1px solid var(--pl-line-strong);
+    color: #fff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%2399a3b2'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+    min-height: 48px;
+    font-size: .88rem;
+}
+#quickSearch .form-select:focus,
+.pl-search .form-select:focus { border-color: var(--pl-blue); box-shadow: 0 0 0 3px rgba(17, 153, 224, .28); }
+#quickSearch option { color: #14161a; background: #fff; }
+#quickSearch .btn { width: 100%; }
+
+/* Segmented Full price / Monthly toggle */
+.pl-seg {
+    display: flex;
+    background: var(--pl-ink-3);
+    border: 1px solid var(--pl-line-strong);
+    border-radius: 4px;
+    padding: 3px;
+    margin-bottom: .9rem;
+}
+.pl-seg button {
+    flex: 1 1 50%;
+    border: 0;
+    background: transparent;
+    color: rgba(255, 255, 255, .66);
+    font-family: var(--pl-display);
+    font-weight: 800;
+    font-size: .74rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    padding: .65rem .4rem;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.pl-seg button.is-on { background: var(--pl-blue); color: #fff; }
+.pl-seg button:not(.is-on):hover { color: #fff; }
+
+/* --- Section furniture ---------------------------------------------------- */
+section { position: relative; }
+.pl-section-dark { background: var(--pl-ink); color: rgba(255, 255, 255, .82); }
+.pl-section-dark h2, .pl-section-dark h3, .pl-section-dark .h2, .pl-section-dark .h3 { color: #fff; }
+.pl-section-dark .lead { color: rgba(255, 255, 255, .7); }
+
+.text-bg-card,
+.text-bg-card-d,
+.text-bg-card-l,
+.text-bg-primary-l {
+    background: var(--pl-paper) !important;
+    color: #14161a !important;
+}
+.bg-primary-l, .text-bg-primary-l { background: var(--pl-paper) !important; }
+.text-bg-primary { background: var(--pl-navy) !important; color: #fff !important; }
+.bg-primary { background: var(--pl-navy) !important; }
+
+.pl-divider {
+    width: 56px;
+    height: 3px;
+    background: var(--pl-blue);
+    border: 0;
+    opacity: 1;
+    margin: 1rem 0 1.4rem;
+}
+
+/* --- Vehicle card --------------------------------------------------------- */
+.vehicle {
+    background: #fff;
+    border: 1px solid rgba(20, 22, 26, .10);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 1px 2px rgba(20, 22, 26, .05);
+    transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.vehicle:hover {
+    border-color: rgba(17, 153, 224, .55);
+    box-shadow: 0 14px 32px rgba(20, 22, 26, .13);
+    transform: translateY(-2px);
+}
+.vehicle .img { background: #dfe5ec; }
+.vehicle .img img { display: block; width: 100%; height: auto; }
+.vehicle .Badges span {
+    background: rgba(20, 22, 26, .82) !important;
+    color: #fff;
+    border-radius: 3px;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+    padding: .2rem .5rem !important;
+}
+.vehicle .card-body { padding: 1rem 1rem 1.1rem; align-items: stretch !important; text-align: left; }
+.vehicle .h6 {
+    color: #5d6675 !important;
+    font-size: .78rem !important;
+    font-weight: 600;
+    letter-spacing: .02em;
+    border-bottom: 1px solid rgba(20, 22, 26, .08) !important;
+    padding-bottom: .6rem !important;
+    text-transform: none;
+}
+.vehicle .card-title, .vehicle .h5, .vehicle .vstack > .h5 {
+    font-size: 1.02rem;
+    font-weight: 800;
+    letter-spacing: -.01em;
+    color: #14161a !important;
+    text-align: left;
+}
+.vehicle .price, .vehicle .finance-flex .price span { color: #14161a; font-weight: 800; }
+.vehicle .monthly, .vehicle .finance-flex .monthly span { color: var(--pl-blue-d); font-weight: 800; }
+.vehicle .btn { padding: .62rem .9rem; font-size: .7rem; letter-spacing: .08em; }
+
+/* Push the CTA row to the bottom of every card so a grid lines up */
+.vehicle .card-body > .mt-auto,
+.vehicle .sl-btns { margin-top: auto; }
+
+/* --- Body-type tiles ------------------------------------------------------ */
+.pl-bodytypes { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; }
+.pl-bodytype {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: .35rem;
+    padding: 1.05rem 1.1rem;
+    border: 1px solid var(--pl-line-strong);
+    border-radius: 5px;
+    background: var(--pl-ink-2);
+    color: #fff;
+    text-decoration: none;
+    min-height: 108px;
+    transition: background-color .18s ease, border-color .18s ease, transform .18s ease;
+}
+.pl-bodytype:hover, .pl-bodytype:focus {
+    background: var(--pl-navy);
+    border-color: var(--pl-navy);
+    color: #fff;
+    transform: translateY(-2px);
+}
+.pl-bodytype .pl-bt-name {
+    font-size: .95rem;
+    font-weight: 800;
+    letter-spacing: .01em;
+    text-transform: capitalize;
+}
+.pl-bodytype .pl-bt-count {
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .58);
+}
+.pl-bodytype:hover .pl-bt-count { color: rgba(255, 255, 255, .82); }
+.pl-bodytype.pl-bodytype-all { background: var(--pl-blue); border-color: var(--pl-blue); }
+.pl-bodytype.pl-bodytype-all .pl-bt-count { color: rgba(255, 255, 255, .8); }
+@media (max-width: 991.98px) { .pl-bodytypes { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 575.98px) { .pl-bodytypes { grid-template-columns: repeat(2, 1fr); } }
+
+/* --- Reviews -------------------------------------------------------------- */
+.pl-review {
+    background: #fff;
+    border: 1px solid rgba(20, 22, 26, .10);
+    border-radius: 6px;
+    padding: 1.35rem 1.4rem;
+    height: 100%;
+}
+.pl-review .pl-stars { color: #f5a623; font-size: .82rem; letter-spacing: .12em; }
+.pl-review p { font-size: .95rem; line-height: 1.65; color: #2b3038; margin: .7rem 0 1rem; }
+.pl-review .pl-review-name { font-weight: 800; font-size: .85rem; color: #14161a; }
+.pl-review .pl-review-meta { font-size: .74rem; color: #78828f; letter-spacing: .06em; text-transform: uppercase; }
+
+/* --- Visit / travel ------------------------------------------------------- */
+.pl-visit {
+    background: linear-gradient(135deg, var(--pl-navy) 0%, var(--pl-ink) 62%);
+    color: #fff;
+    border-radius: 8px;
+    padding: clamp(1.6rem, 4vw, 2.8rem);
+}
+.pl-visit h2 { color: #fff; }
+.pl-visit .pl-travel { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.6rem; }
+.pl-visit .pl-travel-item {
+    border-top: 2px solid var(--pl-blue);
+    padding-top: .7rem;
+}
+.pl-visit .pl-travel-item .pl-time { font-size: 1.5rem; font-weight: 800; color: #fff; display: block; line-height: 1.1; }
+.pl-visit .pl-travel-item .pl-place { font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .66); }
+@media (max-width: 575.98px) { .pl-visit .pl-travel { grid-template-columns: 1fr; } }
+
+/* Map embed on the contact page */
+.pl-map { border: 1px solid rgba(20, 22, 26, .12); border-radius: 6px; overflow: hidden; }
+.pl-map iframe { display: block; width: 100%; height: 380px; border: 0; }
+
+/* --- FAQ ------------------------------------------------------------------ */
+.accordion { --bs-accordion-bg: #fff; --bs-accordion-border-color: rgba(20, 22, 26, .12); }
+.accordion .accordion-item { border-radius: 5px; margin-bottom: .6rem; overflow: hidden; }
+.accordion .accordion-button {
+    font-family: var(--pl-display);
+    font-weight: 800;
+    font-size: .98rem;
+    letter-spacing: -.005em;
+    color: #14161a;
+    background: #fff;
+    padding: 1.05rem 1.25rem;
+}
+.accordion .accordion-button:not(.collapsed) {
+    color: #fff;
+    background: var(--pl-navy);
+    box-shadow: none;
+}
+.accordion .accordion-button:not(.collapsed):after { filter: invert(1) grayscale(1) brightness(3); }
+.accordion .accordion-button:focus { box-shadow: 0 0 0 3px rgba(17, 153, 224, .22); }
+.accordion .accordion-body { color: #3c4450; font-size: .95rem; line-height: 1.7; }
+
+/* --- Footer --------------------------------------------------------------- */
+footer#footer, #footer {
+    background: var(--pl-ink);
+    color: rgba(255, 255, 255, .66);
+    border-top: 1px solid var(--pl-line);
+    font-size: .9rem;
+}
+#footer h2, #footer h3, #footer .h5, #footer .h6 { color: #fff; }
+#footer a { color: rgba(255, 255, 255, .72); text-decoration: none; }
+#footer a:hover { color: var(--pl-blue-lt); }
+#footer .pl-footer-head {
+    font-size: .74rem;
+    font-weight: 800;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: .9rem;
+}
+#footer .pl-legal {
+    border-top: 1px solid var(--pl-line);
+    font-size: .78rem;
+    color: rgba(255, 255, 255, .48);
+}
+#footer .pl-legal a { color: rgba(255, 255, 255, .62); }
+#footer .form-control, #footer .form-select { background: var(--pl-ink-3); border-color: var(--pl-line-strong); color: #fff; }
+
+/* Social chips */
+#footer .social a, .pl-social a {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 38px; height: 38px; border-radius: 4px;
+    background: var(--pl-ink-3); color: #fff;
+}
+#footer .social a:hover, .pl-social a:hover { background: var(--pl-blue); color: #fff; }
+
+/* --- Stock listing -------------------------------------------------------- */
+#Stocklist .card, #Stocklist .vehicle { background: #fff; }
+#Stocklist .pl-filterbar {
+    background: #fff;
+    border: 1px solid rgba(20, 22, 26, .12);
+    border-radius: 6px;
+    padding: 1rem;
+    box-shadow: 0 6px 20px rgba(20, 22, 26, .06);
+}
+.pagination { --bs-pagination-color: #14161a; --bs-pagination-bg: #fff; --bs-pagination-border-color: rgba(20,22,26,.12); }
+.pagination .page-item.active .page-link { background: var(--pl-blue); border-color: var(--pl-blue); color: #fff; }
+.pagination .page-link:hover { background: var(--pl-paper); color: var(--pl-blue-d); }
+
+/* --- Vehicle detail ------------------------------------------------------- */
+.spec-box { border-radius: 5px !important; border-color: rgba(20, 22, 26, .12) !important; background: #fff; }
+.spec-box .value { font-weight: 800; }
+#navTab .nav-link { border-radius: 4px 4px 0 0; font-weight: 800; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+#navTab .nav-link.active { box-shadow: inset 0 3px 0 var(--pl-blue); color: var(--pl-blue-d); }
+.vdp-tab-content { border-radius: 0 5px 5px 5px; }
+.vdp-thumb.is-active { border-color: var(--pl-blue); }
+.vdp-thumbs-nav { background: var(--pl-blue); }
+
+/* Vehicle price block */
+.finance-flex .price:before, .finance-flex .monthly:before {
+    font-size: .72rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; opacity: .55;
+}
+
+/* --- Cookie banner & back to top ----------------------------------------- */
+#cookie-consent-banner { background: var(--pl-ink-2) !important; color: #fff; border-top: 2px solid var(--pl-blue); }
+#cookie-consent-banner a { color: var(--pl-blue-lt); }
+#scroll-to-top { background: var(--pl-blue); border-color: var(--pl-blue); color: #fff; }
+
+/* --- Accessibility / misc ------------------------------------------------- */
+:focus-visible { outline: 3px solid var(--pl-blue-lt); outline-offset: 2px; }
+.skip-link:focus { background: #fff; color: var(--pl-ink); }
+img { max-width: 100%; }
+.pl-kicker-stat { font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 800; line-height: 1; color: #fff; }
+.pl-kicker-stat span { display: block; font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.6); margin-top: .45rem; }
+
+@media (prefers-reduced-motion: reduce) {
+    * { animation-duration: .001ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+    .header-c, #footer, #cookie-consent-banner, #scroll-to-top, .pl-trust { display: none !important; }
+    body, .pl-light, .pl-section-dark { background: #fff !important; color: #000 !important; }
+}
+
+/* --- Pulse corrections: header strip + hero search panel ------------------ */
+/* The navbar strip renders from the offcanvas body in this template; make it
+   navy instead of the compiled red whatever element carries it. */
+.header-c .offcanvas-body,
+.header-c .offcanvas-body.text-bg-secondary,
+.header-c .bg-secondary-d,
+.header-c .navbar { background: var(--pl-navy) !important; }
+.header-c .offcanvas-body { color: #fff; }
+.header-c .navbar-nav { flex-direction: row; }
+
+/* The hero search is a bare container in this skin, not a Bootstrap card */
+#quickSearch {
+    background: var(--pl-ink-2);
+    border: 1px solid var(--pl-line-strong);
+    border-radius: 6px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
+    padding: 1rem;
+}
+#quickSearch .search-form { margin: 0; }
+#quickSearch .form-select { min-height: 48px; }
+
+/* --- Pulse corrections: compiled styles win on specificity, so be explicit -- */
+.btn-secondary {
+    background-color: var(--pl-blue) !important;
+    border-color: var(--pl-blue) !important;
+    color: #fff !important;
+}
+.btn-secondary:hover, .btn-secondary:focus {
+    background-color: var(--pl-blue-d) !important;
+    border-color: var(--pl-blue-d) !important;
+}
+.btn-outline-secondary {
+    background-color: transparent !important;
+    border-color: var(--pl-line-strong) !important;
+    color: #fff !important;
+}
+.text-secondary { color: var(--pl-blue) !important; }
+.border-secondary { border-color: var(--pl-blue) !important; }
+
+/* Active nav item: no red pill, just the underline */
+.header-c .navbar .nav-link.active,
+.header-c .navbar .nav-link[aria-current],
+.header-c .offcanvas-body .nav-link.active {
+    background: transparent !important;
+    color: #fff !important;
+}
+
+/* Stock cards on a dark band */
+.pl-section-dark .vehicle {
+    background: var(--pl-ink-2);
+    border-color: var(--pl-line-strong);
+}
+.pl-section-dark .vehicle .card-title,
+.pl-section-dark .vehicle .h5,
+.pl-section-dark .vehicle .price,
+.pl-section-dark .vehicle .finance-flex .price span { color: #fff !important; }
+.pl-section-dark .vehicle .h6 { color: rgba(255, 255, 255, .62) !important; border-bottom-color: var(--pl-line) !important; }
+.pl-section-dark .vehicle .monthly,
+.pl-section-dark .vehicle .finance-flex .monthly span { color: var(--pl-blue-lt) !important; }
+.pl-section-dark .vehicle a { color: #fff; }
+.pl-section-dark .vehicle .details li, .pl-section-dark .vehicle .features li { color: rgba(255, 255, 255, .72); }
+.pl-section-dark .swiper-button-next, .pl-section-dark .swiper-button-prev { background: var(--pl-blue); }
+
+/* --- Pulse corrections: card surfaces, CTA buttons, nav, cookie bar -------- */
+/* The compiled utility classes carry !important, so the card surface has to be
+   re-stated at the same weight or vehicles inherit the wrong background. */
+.vehicle.card, .vehicle.text-bg-card-l, .vehicle.text-bg-card {
+    background: #fff !important;
+    color: #14161a !important;
+}
+.pl-section-dark .vehicle.card,
+.pl-section-dark .vehicle.text-bg-card-l,
+.pl-section-dark .vehicle.text-bg-card {
+    background: var(--pl-ink-2) !important;
+    border: 1px solid var(--pl-line-strong) !important;
+    color: #fff !important;
+}
+.pl-section-dark .vehicle .price,
+.pl-section-dark .vehicle .price span,
+.pl-section-dark .vehicle .stat { color: #fff !important; }
+.pl-section-dark .vehicle .monthly,
+.pl-section-dark .vehicle .monthly span { color: var(--pl-blue-lt) !important; }
+.pl-section-dark .vehicle .finance-flex .price:before,
+.pl-section-dark .vehicle .finance-flex .monthly:before { color: rgba(255, 255, 255, .55) !important; }
+.pl-section-dark .vehicle .finance-flex .monthly:after { background: var(--pl-line-strong) !important; }
+.pl-section-dark .vehicle .card-body { background: transparent !important; }
+
+/* Card action row in the house palette */
+.btn.btn-reserve {
+    background-color: transparent !important;
+    border: 1px solid rgba(255, 255, 255, .32) !important;
+    color: #fff !important;
+}
+.btn.btn-reserve:hover, .btn.btn-reserve:focus {
+    background-color: #fff !important;
+    border-color: #fff !important;
+    color: #14161a !important;
+}
+.btn.btn-finance {
+    background-color: var(--pl-blue) !important;
+    border: 1px solid var(--pl-blue) !important;
+    color: #fff !important;
+}
+.btn.btn-finance:hover, .btn.btn-finance:focus {
+    background-color: var(--pl-blue-d) !important;
+    border-color: var(--pl-blue-d) !important;
+}
+.vehicle .btn.btn-whatsapp { background-color: var(--pl-green) !important; border-color: var(--pl-green) !important; color: #06281a !important; }
+
+/* Light-band cards keep white surfaces and dark text */
+.text-bg-card, .text-bg-card-l, .text-bg-card-d { background: #fff !important; color: #14161a !important; }
+
+/* Nav: strip any filled pill on the current page */
+.header-c .navbar a.nav-link,
+.header-c .navbar a.nav-link.active,
+.header-c .navbar a.nav-link[aria-current] {
+    background-color: transparent !important;
+    color: rgba(255, 255, 255, .88) !important;
+}
+.header-c .navbar a.nav-link.active,
+.header-c .navbar a.nav-link[aria-current] { color: #fff !important; }
+
+/* Cookie bar */
+#cookie-consent-banner {
+    background: var(--pl-ink-2) !important;
+    border-top: 2px solid var(--pl-blue);
+    color: #fff !important;
+}
+#cookie-consent-banner .h5 { color: #fff; font-size: .95rem; }
+#cookie-consent-banner .btn { background: var(--pl-blue) !important; border-color: var(--pl-blue) !important; color: #fff !important; }
+#cookie-consent-banner .btn-outline-secondary,
+#cookie-consent-banner .btn-link { background: transparent !important; color: rgba(255,255,255,.8) !important; border-color: rgba(255,255,255,.3) !important; }
+
+/* --- Pulse corrections: strip the Parkside signature furniture ------------- */
+/* The base skin paints two rotated strips (red + white) under the homepage hero
+   and offsets the caption by a fixed margin. Neither belongs on this design. */
+.Home #hero-wrap:before,
+.Home #hero-wrap:after { display: none !important; }
+.Home #hero-wrap .caption { top: 0 !important; margin-bottom: 0 !important; }
+#hero-wrap #hero { height: 100% !important; }
+.hero-3 #hero { height: 100% !important; }
+
+/* --- Pulse: body-type tiles + visit panel --------------------------------- */
+.eyebrow {
+    display: inline-block;
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--pl-blue-lt);
+    margin-bottom: .5rem;
+}
+.pl-bodytypes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.pl-bodytype {
+    display: flex; flex-direction: column; gap: .25rem;
+    padding: 1.15rem 1.25rem;
+    background: var(--pl-ink-2);
+    border: 1px solid var(--pl-line-strong);
+    border-radius: 5px;
+    text-decoration: none;
+    transition: .18s border-color, .18s transform, .18s background;
+}
+.pl-bodytype:hover { border-color: var(--pl-blue); background: #20242b; transform: translateY(-2px); }
+.pl-bt-name { font-weight: 600; color: #fff; font-size: 1.02rem; }
+.pl-bt-count { font-size: .8rem; color: var(--pl-mute); letter-spacing: .02em; }
+.pl-bodytype-all { background: var(--pl-blue); border-color: var(--pl-blue); }
+.pl-bodytype-all .pl-bt-name, .pl-bodytype-all .pl-bt-count { color: #fff; }
+.pl-bodytype-all .pl-bt-count { color: rgba(255,255,255,.8); }
+
+.pl-visit {
+    background: var(--pl-ink-2);
+    border: 1px solid var(--pl-line-strong);
+    border-radius: 6px;
+    padding: 2.25rem;
+}
+.pl-visit h2 { color: #fff; }
+.pl-kicker-stat {
+    background: #20242b; border: 1px solid var(--pl-line-strong); border-radius: 5px;
+    padding: 1rem 1.1rem; font-size: 2rem; font-weight: 800; color: #fff; line-height: 1;
+    display: flex; flex-direction: column; gap: .4rem;
+}
+.pl-kicker-stat span { font-size: .74rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--pl-mute); }
+.pl-btn-white { background: #fff; color: var(--pl-ink); border: 1px solid #fff; font-weight: 600; }
+.pl-btn-white:hover { background: #e7edf3; color: var(--pl-ink); }
+@media (max-width: 991.98px) {
+    .pl-bodytypes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .pl-visit { padding: 1.4rem; }
+}
+
+/* --- Pulse: vehicle card internals ---------------------------------------- */
+.pl-section-dark .vehicle h4 .fs-4 {
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 1.06rem;
+    letter-spacing: -.01em;
+}
+.pl-section-dark .vehicle h4 small { color: rgba(255, 255, 255, .58) !important; }
+.pl-section-dark .vehicle .h6 { color: rgba(255, 255, 255, .55) !important; font-size: .78rem; font-weight: 500; }
+.pl-section-dark .vehicle .spec-box {
+    background: #20242b !important;
+    border-color: var(--pl-line-strong) !important;
+    color: #fff !important;
+}
+.pl-section-dark .vehicle .spec-box .value,
+.pl-section-dark .vehicle .spec-box strong { color: #fff !important; font-size: .8rem; font-weight: 600; }
+.pl-section-dark .vehicle .Badges span.bg-secondary,
+.vehicle .Badges span.bg-secondary { background-color: var(--pl-blue) !important; color: #fff !important; }
+
+/* Light sections keep white spec boxes with dark text */
+.vehicle .spec-box.text-bg-card-d { background: #f0f3f5 !important; border-color: #e3e7ec !important; color: #14161a !important; }
+.vehicle .spec-box .value { color: inherit !important; }
+
+/* Specificity tie-break: the light-card rule above carries three selectors too */
+.pl-section-dark .vehicle .spec-box.text-bg-card-d,
+.pl-section-dark .vehicle .spec-box.text-bg-card {
+    background: #20242b !important;
+    border-color: var(--pl-line-strong) !important;
+    color: #fff !important;
+}
+
+/* --- Pulse: the compiled skin's red lives in utility classes --------------- */
+.bg-secondary, .text-bg-secondary { background-color: var(--pl-blue) !important; color: #fff !important; }
+.bg-secondary-d, .text-bg-secondary-d { background-color: var(--pl-navy) !important; color: #fff !important; }
+.bg-secondary-l, .text-bg-secondary-l { background-color: #e8f4fb !important; color: #14161a !important; }
+.border-secondary, .border-secondary-d, .border-secondary-l { border-color: var(--pl-blue) !important; }
+.btn-outline-secondary { border-color: var(--pl-blue) !important; color: var(--pl-blue) !important; background: transparent !important; }
+.btn-outline-secondary:hover { background: var(--pl-blue) !important; color: #fff !important; }
+.link-secondary, a.link-secondary { color: var(--pl-blue) !important; }
+.btn.btn-reserve { background: transparent !important; border: 1px solid var(--pl-blue) !important; color: var(--pl-blue) !important; }
+.btn.btn-reserve:hover { background: var(--pl-blue) !important; color: #fff !important; }
+.pl-section-dark .vehicle .btn.btn-reserve { border-color: rgba(255,255,255,.34) !important; color: #fff !important; }
+.pl-section-dark .vehicle .btn.btn-reserve:hover { background: #fff !important; color: var(--pl-ink) !important; }
+::selection { background: var(--pl-blue); color: #fff; }
+a:focus-visible, .btn:focus-visible, .form-control:focus, .form-select:focus {
+    outline: 2px solid var(--pl-blue) !important;
+    outline-offset: 2px;
+    box-shadow: none !important;
+}
+
+/* --- Pulse: button variants with -d / -l suffixes ------------------------- */
+.btn.btn-secondary-d, .btn-secondary-d { background: var(--pl-blue) !important; border: 1px solid var(--pl-blue) !important; color: #fff !important; }
+.btn.btn-secondary-d:hover { background: var(--pl-blue-d) !important; border-color: var(--pl-blue-d) !important; }
+.btn.btn-secondary-l, .btn-secondary-l { background: #e8f4fb !important; border: 1px solid #d3e8f6 !important; color: var(--pl-blue-d) !important; }
+.btn.btn-primary { background: var(--pl-navy) !important; border: 1px solid var(--pl-navy) !important; color: #fff !important; }
+.btn.btn-primary:hover { background: #25307a !important; border-color: #25307a !important; }
+.btn.btn-primary-d { background: var(--pl-ink) !important; border: 1px solid var(--pl-ink) !important; color: #fff !important; }
+.btn.btn-white { background: #fff !important; border: 1px solid #fff !important; color: var(--pl-ink) !important; }
