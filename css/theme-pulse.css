@@ -927,3 +927,29 @@ a:focus-visible, .btn:focus-visible, .form-control:focus, .form-select:focus {
 .btn.btn-primary:hover { background: #25307a !important; border-color: #25307a !important; }
 .btn.btn-primary-d { background: var(--pl-ink) !important; border: 1px solid var(--pl-ink) !important; color: #fff !important; }
 .btn.btn-white { background: #fff !important; border: 1px solid #fff !important; color: var(--pl-ink) !important; }
+
+/* --- Pulse: stock filter panel ------------------------------------------- */
+#search-wrap {
+    background: var(--pl-ink) !important;
+    border-bottom: 1px solid var(--pl-line-strong);
+    padding-block: 1.5rem !important;
+}
+#search-wrap .search-form { margin: 0; }
+#search-wrap .form-label {
+    font-size: .7rem; font-weight: 600; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--pl-mute) !important; line-height: 1.4 !important;
+}
+#search-wrap .form-select, #search-wrap .form-control {
+    background-color: #20242b !important;
+    border: 1px solid var(--pl-line-strong) !important;
+    color: #fff !important;
+    border-radius: 4px;
+    height: 48px;
+}
+#search-wrap .form-select:focus, #search-wrap .form-control:focus { border-color: var(--pl-blue) !important; }
+#search-wrap .btn[type=submit], #search-wrap .btn-primary {
+    background: var(--pl-blue) !important; border: 1px solid var(--pl-blue) !important;
+    color: #fff !important; height: 48px; width: 100%;
+}
+#search-wrap .form-check-input:checked { background-color: var(--pl-blue) !important; border-color: var(--pl-blue) !important; }
+#search-wrap .form-check-label { color: rgba(255,255,255,.8) !important; font-weight: 500 !important; }
