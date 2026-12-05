@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-template="pulse-v1">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Car finance for used cars in Sheffield. Check what you can borrow through Carki in about 20 seconds on a soft search, or ask Forward Motor Finance if your credit history is less than perfect.">
+    <meta name="author" content="Pulse Motor Company">
+    <meta name="theme-color" content="black">
+    <title>Car Finance in Sheffield, arranged through Carki | Pulse Motor Company</title>
+    <script type="application/json" id="makes-models-json">{"BMW":["M8","i8","X6","X5","7 Series"],"Mercedes-Benz":["C Class","E Class","A Class"],"Audi":["S4 Avant","Q7","A3"],"Land Rover":["Range Rover Sport","Range Rover Evoque","DISCOVERY"],"Jaguar":["XK","F-PACE"],"Tesla":["Model 3"],"Lexus":["NX"],"Ford":["Ranger"],"MINI":["Hatch"]}</script>
+
+        <link rel="canonical" href="https://dealersales.github.io/pulse-demo/finance.html">
+            <meta name="robots" content="noindex, nofollow">
+        <!-- Favicons -->
+    <link rel="icon" href="assets/img/favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+    <link rel="alternate" type="text/markdown" href="llms.txt" title="LLM-friendly summary of Pulse Motor Company">
+    <!-- Preconnect to asset origins -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://stockimages.lon1.cdn.digitaloceanspaces.com">
+    <!-- Self-hosted brand font -->
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/muli-latin.woff2" crossorigin>
+    <!-- Header logo: the first image painted once the splash has faded -->
+    <link rel="preload" as="image" href="assets/logo.png" fetchpriority="high">
+        <!-- Bootstrap CSS -->
+    <link href="assets/vendor/bootstrap.min.css?v=1796402075" rel="stylesheet">
+    <!-- Critical CSS -->
+    <link href="css/critical.css?v=1796402075" rel="stylesheet">
+    <!-- Custom Styles -->
+    <link href="css/style.css?v=1796402970" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat-800-latin.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat-400-latin.woff2" crossorigin>
+    <link href="css/theme-pulse.css?v=1796482986" rel="stylesheet">
+    <!-- Font Awesome (core + solid + brands only) -->
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css" onload="this.rel='stylesheet'">
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/solid.min.css" onload="this.rel='stylesheet'">
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/brands.min.css" onload="this.rel='stylesheet'">
+            <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Car Finance in Sheffield, arranged through Carki | Pulse Motor Company | Pulse Motor Company">
+    <meta property="og:description" content="Car finance for used cars in Sheffield. Check what you can borrow through Carki in about 20 seconds on a soft search, or ask Forward Motor Finance if your credit history is less than perfect.">
+    <meta property="og:url" content="https://dealersales.github.io/pulse-demo/finance.html">
+    <meta property="og:site_name" content="Pulse Motor Company">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:image" content="https://dealersales.github.io/pulse-demo/assets/logo.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Car Finance in Sheffield, arranged through Carki | Pulse Motor Company | Pulse Motor Company">
+    <meta name="twitter:description" content="Car finance for used cars in Sheffield. Check what you can borrow through Carki in about 20 seconds on a soft search, or ask Forward Motor Finance if your credit history is less than perfect.">
+    <meta name="twitter:image" content="https://dealersales.github.io/pulse-demo/assets/logo.png">
+    <!-- Organization + Website schema (AutoDealer is our LocalBusiness type) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "AutoDealer",
+                "@id": "https://dealersales.github.io/pulse-demo/#organization",
+                "name": "Pulse Motor Company",
+                "url": "https://dealersales.github.io/pulse-demo/",
+                "image": "https://dealersales.github.io/pulse-demo/assets/logo.png",
+                "logo": "https://dealersales.github.io/pulse-demo/assets/logo.png",
+                "telephone": "+441144960142",
+                "email": "sales@pulsemotorcompany.co.uk",
+                                "priceRange": "£15,990-£47,990",                "address": {"@type": "PostalAddress", "streetAddress": "Parkway Business Park", "addressLocality": "Sheffield", "addressRegion": "South Yorkshire", "postalCode": "S9 4WU", "addressCountry": "GB"},
+                                "hasMap": "https://www.google.com/maps/search/?api=1&query=Pulse%20Motor%20Company%20Sheffield%20S9%204WU",
+                "openingHoursSpecification": [{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"09:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"09:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"09:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"09:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"09:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"16:00"}],
+                "sameAs": ["https://www.facebook.com/pulsemotorcompany","https://www.instagram.com/pulsemotorcompany/","https://www.tiktok.com/@pulsemotorcompany"]            },
+            {
+                "@type": "WebSite",
+                "@id": "https://dealersales.github.io/pulse-demo/#website",
+                "url": "https://dealersales.github.io/pulse-demo/",
+                "name": "Pulse Motor Company",
+                "publisher": {"@id": "https://dealersales.github.io/pulse-demo/#organization"},
+                "inLanguage": "en-GB",
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": "https://dealersales.github.io/pulse-demo/stock.php?make={search_term_string}"
+                    },
+                    "query-input": "required name=search_term_string"
+                }
+            }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Who actually provides the finance?","acceptedAnswer":{"@type":"Answer","text":"Carki do, for ordinary applications. They are a credit broker and a trading style of Equaliti Ltd, authorised and regulated by the Financial Conduct Authority. We introduce you to them: they run the checks, quote the rate and put the agreement in place. We do not lend money and we do not decide who is accepted. If your credit history is less than perfect, we will introduce you to Forward Motor Finance instead, who specialise in those cases."}},{"@type":"Question","name":"Does checking my eligibility affect my credit score?","acceptedAnswer":{"@type":"Answer","text":"No. The eligibility check is a soft search, so it leaves no mark on your credit file and other lenders cannot see it. It takes about 20 seconds. A hard search only happens later, if you decide to go ahead with an agreement."}},{"@type":"Question","name":"Can I get finance with a poor credit history?","acceptedAnswer":{"@type":"Answer","text":"That is exactly what Forward Motor Finance are for. They are a specialist motor finance broker with a large lender panel and they deal with poor credit, defaults, CCJs and low credit ratings every day. They run an initial soft search to see what rate they can get before anything is placed, so a declined application is not automatically added to your file. It is not a guarantee, but it is a proper look rather than a straight no."}},{"@type":"Question","name":"Do I need a deposit?","acceptedAnswer":{"@type":"Answer","text":"No deposit is needed. A deposit lowers the amount you borrow and therefore the monthly payment, so it is worth putting something in if you can. Part exchange counts too: we will value your car and the figure comes off the balance."}},{"@type":"Question","name":"Can I use finance with a part exchange?","acceptedAnswer":{"@type":"Answer","text":"Yes, and most customers do. Bring the car in or send us the details and we will value it. The figure goes towards the deposit or comes off the amount you borrow."}},{"@type":"Question","name":"What is the difference between HP and PCP?","acceptedAnswer":{"@type":"Answer","text":"With hire purchase you pay a deposit, then fixed monthly payments, and the car is yours at the end with nothing left to settle. With personal contract purchase the payments are lower because you are only paying off part of the car, and at the end you hand it back, settle a balloon payment or part exchange it. Hire purchase usually suits a car you intend to keep."}},{"@type":"Question","name":"How long does it take to drive away?","acceptedAnswer":{"@type":"Answer","text":"Where the documents are straightforward, it can be under 24 hours from approval. In practice it depends on the lender, the checks and the car being ready. We will tell you honestly where things stand rather than promise a same-day handover we cannot deliver."}},{"@type":"Question","name":"What happens if I miss a payment?","acceptedAnswer":{"@type":"Answer","text":"Speak to the lender before it becomes a problem. A missed payment can be recorded on your credit file, add charges, and in the worst case lead to the car being repossessed. Both brokers and the lender have processes for customers who are struggling and would much rather hear from you early."}}]}</script><script>try{localStorage.setItem("consentMode",JSON.stringify({granted:false,analytics:false,preferences:false,marketing:false}));}catch(e){}</script>
+</head>
+<body itemscope itemtype='https://schema.org/WebPage' class='Page fixed-header'>
+<a class="skip-link" href="#page-main">Skip to main content</a>
+<div id="top"></div>
+
+
+
+<script>
+/* Consent-gated analytics (GA4 / GTM). Only loads after the visitor consents. */
+(function () {
+    var analytics = false;
+    try {
+        var c = JSON.parse(localStorage.getItem('consentMode') || 'null');
+        analytics = !!(c && c.analytics);
+    } catch (e) { analytics = false; }
+    if (!analytics) return;
+        })();
+</script>
+
+<!-- Pulse header: hamburger left, centred wordmark, contact right. The nav
+         itself lives in a drawer so the top of the page is just sky and car. -->
+    <header id="header" class="pl-head fixed-top">
+        <div class="pl-head-bar">
+            <a class="pl-logo" href="index.html" rel="home" aria-label="Pulse Motor Company home">
+                <img src="assets/logo.png" alt="Pulse Motor Company" width="400" height="120">
+            </a>
+
+            <nav class="pl-mainnav d-none d-lg-flex" aria-label="Main">
+                <a class="" href="index.html">Home</a>
+                <a class="" href="stock.html">Cars in stock</a>
+                <a class=" active" href="finance.html">Finance</a>
+                <a class="" href="warranty.html">Warranty</a>
+                <a class="" href="sell-your-car.html">Sell your car</a>
+                <a class="" href="reviews.html">Reviews</a>
+                <a class="" href="about-us.html">About</a>
+                <a class="" href="contact.html">Contact</a>
+            </nav>
+
+            <div class="pl-head-actions">
+                <a class="pl-head-phone" href="tel:+441****0142">
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                    <span>0114 496 0142</span>
+                </a>
+                <a class="pl-head-wa" href="https://wa.me/441144960142" target="_blank" rel="noopener" aria-label="Message us on WhatsApp">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                </a>
+                <button class="pl-burger d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#plDrawer"
+                        aria-controls="plDrawer" aria-expanded="false" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+
+            </header>
+
+<div class="offcanvas offcanvas-start pl-drawer" tabindex="-1" id="plDrawer" aria-labelledby="plDrawerLabel">
+            <div class="offcanvas-header">
+                <span class="pl-drawer-brand"><img src="assets/logo.png" alt="Pulse Motor Company" width="400" height="120"></span>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <nav aria-label="Main">
+                    <ul class="pl-drawer-nav">
+                        <li><a class="" href="index.html">Home</a></li>
+                        <li><a class="" href="stock.html">Cars in stock</a></li>
+                        <li><a class=" active" href="finance.html">Finance</a></li>
+                        <li><a class="" href="warranty.html">Warranty</a></li>
+                        <li><a class="" href="sell-your-car.html">Sell your car</a></li>
+                        <li><a class="" href="reviews.html">Reviews</a></li>
+                        <li><a class="" href="about-us.html">About us</a></li>
+                        <li><a class="" href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="pl-drawer-foot">
+                    <a class="pl-drawer-call" href="tel:+441****0142"><i class="fa-solid fa-phone" aria-hidden="true"></i>0114 496 0142</a>
+                    <p class="pl-drawer-addr">Unit 4, Parkway Business Park, Sheffield S9 4WU</p>
+                    <div class="pl-drawer-social">
+                        <a href="https://wa.me/441144960142" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/pulsemotorcompany" target="_blank" rel="me noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/pulsemotorcompany/" target="_blank" rel="me noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.tiktok.com/@pulsemotorcompany" target="_blank" rel="me noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+<!-- Search Offcanvas -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasSearch" aria-labelledby="offcanvasSearchLabel">
+    <div class="offcanvas-header">
+        <div class="offcanvas-title h5" id="offcanvasSearchLabel">Search our stock</div>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex gap-3 flex-column">
+        <form class="search-form row g-3" method="get" action="stock.html">
+            <div class="d-flex justify-content-between gap-3 align-items-center">
+                <div class="h4 mb-0">Let's get started...</div>
+                <a href="stock.html" class="lh-1 py-2 btn btn-sm rounded-pill btn-danger text-white reset-btn">Reset</a>
+            </div>
+            <div class="col-12">
+                <label class="form-label lh-lg">Make</label>
+                <select class="form-select option-dropdown" name="make">
+                    <option value="">Select Make</option>
+                                        <option value="Audi">Audi</option>
+                                        <option value="BMW">BMW</option>
+                                        <option value="Ford">Ford</option>
+                                        <option value="Jaguar">Jaguar</option>
+                                        <option value="Land Rover">Land Rover</option>
+                                        <option value="Lexus">Lexus</option>
+                                        <option value="MINI">MINI</option>
+                                        <option value="Mercedes-Benz">Mercedes-Benz</option>
+                                        <option value="Tesla">Tesla</option>
+                                    </select>
+            </div>
+            <div class="col-12">
+                <label class="form-label lh-lg">Model</label>
+                <select class="form-select option-dropdown" name="model"><option value="">Select Model</option></select>
+            </div>
+            <div class="col-6">
+                <label class="form-label lh-lg">Min Price</label>
+                <select class="form-select option-dropdown" name="min_price"><option value="">From £</option><option value="16000">£16,000</option><option value="18000">£18,000</option><option value="20000">£20,000</option><option value="25000">£25,000</option><option value="30000">£30,000</option><option value="35000">£35,000</option><option value="40000">£40,000</option></select>
+            </div>
+            <div class="col-6">
+                <label class="form-label lh-lg">Max Price</label>
+                <select class="form-select option-dropdown" name="max_price"><option value="">Up to £</option><option value="16000">£16,000</option><option value="18000">£18,000</option><option value="20000">£20,000</option><option value="25000">£25,000</option><option value="30000">£30,000</option><option value="35000">£35,000</option><option value="40000">£40,000</option></select>
+            </div>
+            <div class="col-12 sticky-bottom mt-3">
+                <button type="submit" class="btn btn-secondary w-100">Search <span class="total-count d-inline-block">20</span></button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<main id="page-main">
+<section class="pl-pagehero"><img class="pl-pagehero-img" src="assets/img/hero/webp/hero-7-1920.webp" srcset="assets/img/hero/webp/hero-7-1920.webp 1920w, /assets/img/hero/webp/hero-7-1280.webp 1280w" sizes="100vw" width="1920" height="800" alt="" loading="eager"><div class="container pl-pagehero-inner"><nav class="pl-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span>Car finance</span></nav><h1>Car finance</h1><p>Arranged through Carki, with Forward Motor Finance for poor credit — Sheffield</p></div></section>
+<!-- Straight answer -->
+<section class="pl-sec pl-sec-dark">
+    <div class="container">
+        <div class="pl-two">
+            <div>
+                <span class="pl-eyebrow"><span class="pl-dash"></span>Finance made easy</span>
+                <h2 class="pl-h2">Finance is sorted before you pick the car, not after</h2>
+                <p class="pl-lead">Carki pre-approve you against your budget rather than one vehicle, so the offer you get is money you can actually spend. Then you choose the car from the forecourt with the figures already agreed.</p>
+                <p class="pl-lead">The check is a soft search, so it does not touch your credit file and other lenders cannot see it. It is a real application, not a calculator, which means an offer you receive is finance you can use — and there is no obligation to take it.</p>
+                <div class="pl-finband-actions" style="margin-top:1.6rem">
+                    <a class="pl-btn-solid" href="https://www.carki.co.uk/" target="_blank" rel="noopener">Check my eligibility<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    <a class="pl-btn-outline" href="#calculator">Work out a payment</a>
+                </div>
+            </div>
+            <div class="pl-finband-card">
+                <span class="pl-finband-card-label">The short version</span>
+                <ul class="pl-checklist" style="margin-top:1rem">
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>No deposit needed</li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>Decision in about 20 seconds, on a soft search</li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>Hire purchase and personal loans compared across a panel</li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>Part exchange put towards the deposit</li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>Drive away in under 24 hours where the paperwork allows</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How it works -->
+<section class="pl-sec">
+    <div class="container">
+        <div class="pl-section-head pl-section-head-c">
+            <div>
+                <span class="pl-eyebrow"><span class="pl-dash"></span>How it works</span>
+                <h2 class="pl-h2">Three steps, and the finance is done first</h2>
+            </div>
+        </div>
+        <div class="pl-steps">
+            <div class="pl-step">
+                <span class="pl-step-num">01</span>
+                <h3>Check what you can borrow</h3>
+                <p>A short form through Carki: address, contact details, income and outgoings, and what you want to borrow. The soft search answers in about 20 seconds without marking your file.</p>
+            </div>
+            <div class="pl-step">
+                <span class="pl-step-num">02</span>
+                <h3>Pick the car</h3>
+                <p>Come and look at <a href="stock.html">what we have in stock</a>, or send us the one you have seen advertised. If you are trading something in, we will value it and it comes off the balance.</p>
+            </div>
+            <div class="pl-step">
+                <span class="pl-step-num">03</span>
+                <h3>Sign and drive</h3>
+                <p>The broker and the lender finalise the agreement and send you the documents to read before you sign. Nothing is agreed on the day without a written quotation in your hand.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Calculator -->
+<section class="pl-sec pl-sec-dark" id="calculator">
+    <div class="container">
+        <div class="pl-two" style="align-items:center">
+            <div>
+                <span class="pl-eyebrow"><span class="pl-dash"></span>Payment calculator</span>
+                <h2 class="pl-h2">What would it cost a month?</h2>
+                <p class="pl-lead">Move the sliders for a rough monthly figure. This is our own illustration at 19.9% APR, the representative rate — it is not a quote, and the rate you are offered depends on your circumstances.</p>
+                <p class="pl-fineprint">Illustration only, at 19.9% APR over the term shown. Finance is subject to status and affordability. Applicants must be 18 or over and a UK resident. Guarantees and indemnities may be required.</p>
+            </div>
+            <div class="pl-calc">
+                <div id="plCalc">
+                    <label for="calcPrice">Cash price <span id="calcPriceOut">£12,995</span></label>
+                    <input type="range" id="calcPrice" min="3000" max="45000" step="500" value="12995">
+                    <label for="calcDeposit">Deposit <span id="calcDepositOut">£0</span></label>
+                    <input type="range" id="calcDeposit" min="0" max="10000" step="100" value="0">
+                    <label for="calcTerm">Term <span id="calcTermOut">48 months</span></label>
+                    <input type="range" id="calcTerm" min="24" max="60" step="12" value="48">
+                    <div class="pl-calc-out">
+                        <div><span>Monthly payment</span><strong class="pl-calc-total" id="calcMonthly">£—</strong></div>
+                        <div><span>Amount of credit</span><strong id="calcCredit">£—</strong></div>
+                        <div><span>Total amount payable</span><strong id="calcTotal">£—</strong></div>
+                        <div><span>Representative APR</span><strong>19.9%</strong></div>
+                    </div>
+                    <a class="pl-btn-solid" style="width:100%;justify-content:center;margin-top:1.3rem" href="https://www.carki.co.uk/" target="_blank" rel="noopener">Get a real quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Representative example -->
+<section class="pl-sec pl-sec-white">
+    <div class="container">
+        <div class="pl-two">
+            <div>
+                <span class="pl-eyebrow" style="color:#1199e0"><span class="pl-dash"></span>Representative example</span>
+                <h2 style="font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:1rem">The figures, written down</h2>
+                                <div class="pl-example"><p class="mb-1"><b>We are a credit broker, not a lender.</b> Rates from 10.4% APR. Representative example:</p><p class="mb-0"><small>Cash price £12,995.00, deposit £1,299.50, total amount of credit £11,695.50, 60 monthly payments of £298.82, total amount payable £19,228.46, representative 19.9% APR. Finance is subject to status and affordability. Applicants must be 18 or over and a UK resident. Guarantees and indemnities may be required.</small></p></div>
+                            </div>
+            <div>
+                <h2 style="font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:1rem">We are a credit broker, not a lender</h2>
+                <p style="color:#55606f">We introduce customers to Carki, who act as the credit broker: they compare lenders, quote the rate and arrange the agreement in your name. We receive a commission for the introduction — a fixed fee or a percentage of the amount financed — and it does not change the rate you are offered or the total amount repayable. Our service is free to you.</p>
+                <p style="color:#55606f;margin-bottom:.6rem"><strong>Carki</strong> is a trading style of Equaliti Ltd, registered in England and Wales (13109643), authorised and regulated by the Financial Conduct Authority and on the Financial Services Register (952416). Registered address 20-22 Wenlock Road, London, N1 7GU. Licensed by the Information Commissioner's Office (ZB349066).</p>
+                <p style="color:#55606f;margin:0"><strong>Forward Motor Finance</strong> are a specialist motor finance broker based in Hull, East Yorkshire, and are authorised and regulated by the Financial Conduct Authority. Where we introduce you to them, their own disclosure, rates and terms apply.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Forward Motor Finance: poor credit -->
+<section class="pl-sec pl-sec-dark">
+    <div class="container">
+        <div class="pl-fmf">
+            <div class="pl-two" style="align-items:center">
+                <div>
+                    <span class="pl-eyebrow"><span class="pl-dash"></span>Less than perfect credit?</span>
+                    <h2>Forward Motor Finance look at the cases others turn away</h2>
+                    <p>Defaults, missed payments, CCJs, a thin credit file, or a self-employed income that does not fit a tick box — none of these are an automatic no. Forward Motor Finance are a specialist motor finance broker with a large lender panel, and poor credit is their everyday work, not a side line.</p>
+                    <p>They run an initial soft search to see what rate they can get before anything is placed, so you are not collecting hard searches while you shop. If they cannot help, they will tell you why.</p>
+                    <div class="pl-finband-actions">
+                        <a class="pl-btn-solid" href="https://forwardmotorfinance.co.uk/application-form/" target="_blank" rel="noopener">Apply through Forward Motor Finance<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a class="pl-btn-outline" href="tel:+441144960142"><i class="fa-solid fa-phone" aria-hidden="true"></i>0114 496 0142</a>
+                    </div>
+                    <p class="pl-fineprint">We are paid a commission by Forward Motor Finance for introductions. It does not affect the rate you are offered. Finance is subject to status and affordability.</p>
+                </div>
+                <div class="pl-finband-card" style="background:#14171d;border-color:rgba(255,255,255,.12)">
+                    <span class="pl-finband-card-label">What they look at</span>
+                    <ul class="pl-checklist" style="margin-top:1rem">
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>Poor or low credit rating</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>Defaults, arrears and CCJs</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>Limited or no credit history</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>Self-employed and variable income</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>Cars, vans, motorhomes and motorbikes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="finance-faqs" class="py-4 py-lg-5 text-bg-light">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="text-center mb-4">
+                    <h2 class="fs-3 mb-2">Finance questions</h2>
+                    <p class="opacity-75 mb-0">The ones customers actually ask, answered straight.</p>
+                </div>
+                <div class="accordion" id="finance-accordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="finance-head-0">
+                            <button class="accordion-button " type="button" data-bs-toggle="collapse" data-bs-target="#finance-body-0" aria-expanded="true" aria-controls="finance-body-0">Who actually provides the finance?</button>
+                        </h3>
+                        <div id="finance-body-0" class="accordion-collapse collapse show" aria-labelledby="finance-head-0" data-bs-parent="#finance-accordion">
+                            <div class="accordion-body">Carki do, for ordinary applications. They are a credit broker and a trading style of Equaliti Ltd, authorised and regulated by the Financial Conduct Authority. We introduce you to them: they run the checks, quote the rate and put the agreement in place. We do not lend money and we do not decide who is accepted. If your credit history is less than perfect, we will introduce you to Forward Motor Finance instead, who specialise in those cases.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="finance-head-1">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#finance-body-1" aria-expanded="false" aria-controls="finance-body-1">Does checking my eligibility affect my credit score?</button>
+                        </h3>
+                        <div id="finance-body-1" class="accordion-collapse collapse " aria-labelledby="finance-head-1" data-bs-parent="#finance-accordion">
+                            <div class="accordion-body">No. The eligibility check is a soft search, so it leaves no mark on your credit file and other lenders cannot see it. It takes about 20 seconds. A hard search only happens later, if you decide to go ahead with an agreement.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="finance-head-2">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#finance-body-2" aria-expanded="false" aria-controls="finance-body-2">Can I get finance with a poor credit history?</button>
+                        </h3>
+                        <div id="finance-body-2" class="accordion-collapse collapse " aria-labelledby="finance-head-2" data-bs-parent="#finance-accordion">
+                            <div class="accordion-body">That is exactly what Forward Motor Finance are for. They are a specialist motor finance broker with a large lender panel and they deal with poor credit, defaults, CCJs and low credit ratings every day. They run an initial soft search to see what rate they can get before anything is placed, so a declined application is not automatically added to your file. It is not a guarantee, but it is a proper look rather than a straight no.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="finance-head-3">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#finance-body-3" aria-expanded="false" aria-controls="finance-body-3">Do I need a deposit?</button>
+                        </h3>
+                        <div id="finance-body-3" class="accordion-collapse collapse " aria-labelledby="finance-head-3" data-bs-parent="#finance-accordion">
+                            <div class="accordion-body">No deposit is needed. A deposit lowers the amount you borrow and therefore the monthly payment, so it is worth putting something in if you can. Part exchange counts too: we will value your car and the figure comes off the balance.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="finance-head-4">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#finance-body-4" aria-expanded="false" aria-controls="finance-body-4">Can I use finance with a part exchange?</button>
+                        </h3>
+                        <div id="finance-body-4" class="accordion-collapse collapse " aria-labelledby="finance-head-4" data-bs-parent="#finance-accordion">
+                            <div class="accordion-body">Yes, and most customers do. Bring the car in or send us the details and we will value it. The figure goes towards the deposit or comes off the amount you borrow.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="finance-head-5">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#finance-body-5" aria-expanded="false" aria-controls="finance-body-5">What is the difference between HP and PCP?</button>
+                        </h3>
+                        <div id="finance-body-5" class="accordion-collapse collapse " aria-labelledby="finance-head-5" data-bs-parent="#finance-accordion">
+                            <div class="accordion-body">With hire purchase you pay a deposit, then fixed monthly payments, and the car is yours at the end with nothing left to settle. With personal contract purchase the payments are lower because you are only paying off part of the car, and at the end you hand it back, settle a balloon payment or part exchange it. Hire purchase usually suits a car you intend to keep.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="finance-head-6">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#finance-body-6" aria-expanded="false" aria-controls="finance-body-6">How long does it take to drive away?</button>
+                        </h3>
+                        <div id="finance-body-6" class="accordion-collapse collapse " aria-labelledby="finance-head-6" data-bs-parent="#finance-accordion">
+                            <div class="accordion-body">Where the documents are straightforward, it can be under 24 hours from approval. In practice it depends on the lender, the checks and the car being ready. We will tell you honestly where things stand rather than promise a same-day handover we cannot deliver.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="finance-head-7">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#finance-body-7" aria-expanded="false" aria-controls="finance-body-7">What happens if I miss a payment?</button>
+                        </h3>
+                        <div id="finance-body-7" class="accordion-collapse collapse " aria-labelledby="finance-head-7" data-bs-parent="#finance-accordion">
+                            <div class="accordion-body">Speak to the lender before it becomes a problem. A missed payment can be recorded on your credit file, add charges, and in the worst case lead to the car being repossessed. Both brokers and the lender have processes for customers who are struggling and would much rather hear from you early.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+
+<script>
+(function () {
+    var price = document.getElementById('calcPrice');
+    if (!price) return;
+    var dep = document.getElementById('calcDeposit'), term = document.getElementById('calcTerm');
+    var apr = 19.9 / 100;
+    var fmt = function (n) { return '£' + Math.round(n).toLocaleString('en-GB'); };
+    function calc() {
+        var p = +price.value, d = +dep.value, n = +term.value;
+        var credit = Math.max(p - d, 0), r = apr / 12;
+        var m = r === 0 ? credit / n : credit * r / (1 - Math.pow(1 + r, -n));
+        document.getElementById('calcPriceOut').textContent = fmt(p);
+        document.getElementById('calcDepositOut').textContent = fmt(d);
+        document.getElementById('calcTermOut').textContent = n + ' months';
+        document.getElementById('calcMonthly').textContent = fmt(m);
+        document.getElementById('calcCredit').textContent = fmt(credit);
+        document.getElementById('calcTotal').textContent = fmt(m * n + d);
+    }
+    [price, dep, term].forEach(function (el) { el.addEventListener('input', calc); });
+    calc();
+})();
+</script>
+
+<footer id="footer" class="pl-footer">
+    <div class="pl-footer-cta">
+        <div class="container">
+            <div class="pl-footer-cta-inner">
+                <div>
+                    <span class="pl-eyebrow"><span class="pl-dash"></span>Next step</span>
+                    <h2 class="pl-footer-cta-h">Ready to find your next car?</h2>
+                </div>
+                <div class="pl-footer-cta-actions">
+                    <a class="pl-btn-solid" href="stock.html">Browse the stock</a>
+                    <a class="pl-btn-outline-light" href="tel:+441144960142"><i class="fa-solid fa-phone" aria-hidden="true"></i>0114 496 0142</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="pl-footer-main">
+        <div class="container">
+            <div class="pl-footer-grid">
+                <div class="pl-footer-brand">
+                    <a href="index.html" rel="home" aria-label="Pulse Motor Company home">
+                        <img src="assets/logo.png" alt="Pulse Motor Company" width="400" height="120" loading="lazy">
+                    </a>
+                    <p class="pl-footer-blurb">Used cars in Sheffield, priced honestly and ready to drive away.</p>
+                    <p class="pl-footer-open is-open">Open now</p>
+                    <div class="pl-footer-social">
+                        <a href="https://wa.me/441144960142" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>                        <a href="https://www.facebook.com/pulsemotorcompany" target="_blank" rel="me noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/pulsemotorcompany/" target="_blank" rel="me noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.tiktok.com/@pulsemotorcompany" target="_blank" rel="me noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <nav class="pl-footer-col" aria-label="Explore">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="stock.html">Cars in stock</a></li>
+                        <li><a href="finance.html">Finance</a></li>
+                        <li><a href="sell-your-car.html">Sell your car</a></li>
+                        <li><a href="warranty.html">Warranty</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                        <li><a href="about-us.html">About us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="pl-footer-col">
+                    <h3>Opening hours</h3>
+                    <dl class="pl-footer-hours">
+                                                <div class="pl-footer-hour">
+                            <dt>Monday</dt>
+                            <dd>09:00 – 18:00</dd>
+                        </div>
+                                                <div class="pl-footer-hour">
+                            <dt>Tuesday</dt>
+                            <dd>09:00 – 18:00</dd>
+                        </div>
+                                                <div class="pl-footer-hour">
+                            <dt>Wednesday</dt>
+                            <dd>09:00 – 18:00</dd>
+                        </div>
+                                                <div class="pl-footer-hour">
+                            <dt>Thursday</dt>
+                            <dd>09:00 – 18:00</dd>
+                        </div>
+                                                <div class="pl-footer-hour">
+                            <dt>Friday</dt>
+                            <dd>09:00 – 18:00</dd>
+                        </div>
+                                                <div class="pl-footer-hour">
+                            <dt>Saturday</dt>
+                            <dd>09:00 – 17:00</dd>
+                        </div>
+                                                <div class="pl-footer-hour">
+                            <dt>Sunday</dt>
+                            <dd>10:00 – 16:00</dd>
+                        </div>
+                                            </dl>
+                </div>
+
+                <div class="pl-footer-col">
+                    <h3>Find us</h3>
+                    <ul class="pl-footer-contact">
+                        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Unit 4, Parkway Business Park, Sheffield S9 4WU</span></li>
+                        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+441144960142">0114 496 0142</a></li>
+                        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:sales@pulsemotorcompany.co.uk">sales@pulsemotorcompany.co.uk</a></li>
+                    </ul>
+                    <a class="pl-footer-directions" href="https://www.google.com/maps/search/?api=1&amp;query=Unit%204%2C%20Parkway%20Business%20Park%2C%20Sheffield%20S9%204WU" target="_blank" rel="noopener">Get directions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="pl-footer-legal">
+        <div class="container">
+                        <p>Pulse Motor Company Ltd is a used car dealer. Finance is not arranged through this website.</p>
+                        <div class="pl-footer-legal-links">
+                <span>&copy; 2026 Pulse Motor Company Ltd</span>
+                <a href="privacy.html">Privacy</a>
+                <a href="complaints-policy.html">Complaints</a>
+                <a href="buyers-guide.html">Buyers guide</a>
+                <a id="show-cookie-popup" role="button" tabindex="0">Cookies</a>
+                <a href="https://carsforsale.directory/dealer/pulse-motor-company" target="_blank" rel="noopener">Find us on Cars For Sale</a>
+                <a href="https://www.carro.co.uk" target="_blank" rel="noopener">Stock by Carro</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div id="fixed-btns" class="position-fixed mt-5 d-none d-xl-flex flex-column align-items-center top-50 end-0 gap-2 p-1 px-2 text-bg-background border border-end-0 rounded-start fw-bold">
+    <a id="scroll-to-top" role="button" class="btn btn-icon btn-sm rounded-circle no-gradient btn-transparent text-inherit d-none d-lg-inline-block" data-bs-toggle="tooltip" data-bs-placement="left" title="Jump to top"><i class="fa-solid fa-angle-up fa-2xl"></i></a>
+    <a class="vstack align-items-center" title="Find Us" href="contact.html#map">
+        <span class="btn btn-icon btn-sm rounded-circle btn-secondary-d"><i class="fa-solid fa-location-dot fa-lg"></i></span>
+        <div class="small">Find Us</div>
+    </a>
+    <a role="button" data-bs-toggle="offcanvas" href="#offcanvasSearch" aria-controls="offcanvasSearch" class="vstack align-items-center" title="Search our stock">
+        <span class="btn btn-icon btn-sm rounded-circle btn-primary"><i class="fa-solid fa-search fa-lg"></i></span>
+        <div class="small">Search</div>
+    </a>
+    <a target="_blank" itemprop="sameAs" rel="me noopener" href="https://wa.me/441144960142" class="vstack align-items-center" title="Chat with Pulse Motor Company via WhatsApp">
+        <span class="btn btn-icon btn-sm btn-whatsapp rounded-circle"><i class="fa-brands fa-whatsapp fa-lg"></i></span>
+        <div class="small">Chat</div>
+    </a>
+</div>
+
+<div id="fixed-mobile-btns" class="sticky-bottom justify-content-evenly d-xl-none bottom-0 start-0 d-flex w-100 text-bg-background border-top py-2 z-index-10">
+    <a href="stock.html" data-jump-filters title="Filter our stock by make, model and price" class="text-center px-2 py-1 col lh-1">
+        <i class="fa-solid fa-filter d-block fa-sm lh-1 mb-1"></i>
+        <small class="lh-1 opacity-75">Filter Results</small>
+    </a>
+    <a href="finance.html" title="Adjust your finance" class="text-center px-2 py-1 border-start col lh-1">
+        <i class="fa-solid fa-calculator d-block fa-sm lh-1 mb-1"></i>
+        <small class="lh-1 opacity-75">Adjust Finance</small>
+    </a>
+</div>
+
+<div id="cookie-consent-banner" class="d-print-none card text-bg-primary-d shadow m-1 p-3 position-fixed bottom-0 start-0" role="alert">
+    <div class="h5">Cookie settings</div>
+    <p>This website uses cookies to ensure you get the best experience on our website.<br><a class="link-underline-secondary link-offset-3" href="privacy.html">Learn More.</a></p>
+    <div class="d-grid gap-2 d-flex flex-column flex-sm-row mb-2">
+        <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#cookieModal"><i class="fa-solid fa-sliders me-1"></i>Cookie Preferences</button>
+        <button id="accept-all-cookies" class="cookie-consent-button btn btn-sm btn-secondary">Accept All</button>
+    </div>
+</div>
+
+<div class="modal fade" id="cookieModal" tabindex="-1" aria-labelledby="cookieModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title fs-5" id="cookieModalLabel">Cookie Preferences</div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>Cookies are small data files that websites store on your device (computer, phone, tablet) when you visit them. They act like tiny pieces of information websites remember about you. Here are some key things to know about cookies:</p>
+                <ul>
+                    <li>They make websites work better: Cookies can help websites remember things you've done on previous visits.</li>
+                    <li>They personalise your experience: Cookies can be used to show you content relevant to your interests and browsing habits.</li>
+                    <li>They provide website analytics: Websites can use cookies to understand how visitors use their site, helping them improve your experience.</li>
+                </ul>
+                <div class="h6">It's important to note:</div>
+                <p>Cookies typically don't store personal information that identifies you directly (like your name or email address).</p>
+                <div class="cookie-consent-options d-grid gap-lg-4 gap-2 d-md-flex mb-2">
+                    <label class="fs-5" for="consent-necessary"><input id="consent-necessary" type="checkbox" value="Necessary" checked disabled class="me-2 form-check-input">Necessary</label>
+                    <label class="fs-5" for="consent-analytics"><input id="consent-analytics" type="checkbox" value="Analytics" class="me-2 form-check-input">Analytics</label>
+                    <label class="fs-5" for="consent-preferences"><input id="consent-preferences" type="checkbox" value="Preferences" class="me-2 form-check-input">Preferences</label>
+                    <label class="fs-5" for="consent-marketing"><input id="consent-marketing" type="checkbox" value="Marketing" class="me-2 form-check-input">Marketing</label>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="reject-all-cookies" class="cookie-consent-button btn btn-sm btn-outline-secondary" data-bs-dismiss="modal">Reject All</button>
+                <button id="accept-some-cookies" class="cookie-consent-button btn btn-sm btn-secondary" data-bs-dismiss="modal">Accept Selection</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="assets/vendor/bootstrap.bundle.min.js?v=1796402075"></script>
+<script src="assets/vendor/lazyload.min.js?v=1796402075"></script>
+
+<script src="js/site.js?v=1796402268"></script>
+
+<div style="position:fixed;left:14px;bottom:16px;z-index:99999;background:#111114;color:#faf8f4;border:1px solid #1199e0;font:500 12px/1.45 -apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;padding:8px 12px;max-width:290px;box-shadow:0 6px 24px rgba(0,0,0,.35)"><strong style="color:#4bb8ee;letter-spacing:.08em;text-transform:uppercase;font-size:10px">Template demo</strong><br>Dealer Template Pulse Version 1 &mdash; Digital Sales Consultants. Forms are disabled and this page is not indexed.</div>
+</body>
+</html>

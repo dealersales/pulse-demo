@@ -1860,3 +1860,216 @@ input[type="text"], input[type="email"], input[type="tel"], input[type="number"]
 
 /* Keep the last partner clear of the floating contact rail. */
 @media (min-width: 992px) { .pl-partner-grid { padding-right: 60px; } }
+
+/* ==========================================================================
+   Round 4: social buttons, enquiry modal, finance band, page heroes, finance
+   and warranty pages, review cards.
+   ========================================================================== */
+
+/* Footer socials: blue squares, white icons. */
+.pl-foot-social a,
+.pl-footer-main .pl-foot-social a {
+    background: var(--pl-blue) !important;
+    border: 1px solid var(--pl-blue) !important;
+    color: #fff !important;
+    width: 40px; height: 40px; border-radius: 9px;
+    display: inline-flex; align-items: center; justify-content: center;
+}
+.pl-foot-social a i { color: #fff !important; font-size: 1rem; }
+.pl-foot-social a:hover { background: var(--pl-blue-d) !important; border-color: var(--pl-blue-d) !important; color: #fff !important; }
+
+/* Enquiry modal: white panel, dark labels, light fields. */
+#vehicleEnquiryModal .modal-content,
+.modal .modal-content { background: #fff !important; color: #15171c !important; border: 0; border-radius: 12px; }
+#vehicleEnquiryModal .modal-header,
+.modal .modal-header { border-bottom: 1px solid #e6e9ef !important; padding: 1.1rem 1.4rem; }
+#vehicleEnquiryModal .modal-title,
+.modal .modal-title { color: #15171c !important; font-weight: 700; font-size: 1.05rem; }
+#vehicleEnquiryModal .btn-close,
+.modal .btn-close { filter: none; opacity: .6; }
+#vehicleEnquiryModal .modal-body,
+.modal .modal-body { padding: 1.2rem 1.4rem; color: #15171c !important; }
+#vehicleEnquiryModal .form-label,
+#vehicleEnquiryModal label,
+.modal label { color: #3a4150 !important; font-weight: 700; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; margin-bottom: .35rem; }
+#vehicleEnquiryModal .form-control,
+#vehicleEnquiryModal .form-select,
+.modal .form-control { background: #f6f8fb !important; border: 1px solid #d8dee8 !important; color: #15171c !important; border-radius: 8px; min-height: 46px; }
+#vehicleEnquiryModal .form-control::placeholder,
+.modal .form-control::placeholder { color: #98a1b0 !important; }
+#vehicleEnquiryModal .form-control:focus,
+#vehicleEnquiryModal .form-select:focus,
+.modal .form-control:focus { background: #fff !important; border-color: var(--pl-blue) !important; box-shadow: 0 0 0 3px rgba(17,153,224,.18) !important; }
+#vehicleEnquiryModal textarea.form-control { min-height: 110px; }
+#vehicleEnquiryModal .form-check-label,
+#vehicleEnquiryModal .form-text,
+#vehicleEnquiryModal small,
+.modal small { color: #5a6373 !important; font-weight: 500; }
+#vehicleEnquiryModal .form-check-input { border-color: #b9c2d1 !important; }
+#vehicleEnquiryModal .form-check-input:checked { background-color: var(--pl-blue) !important; border-color: var(--pl-blue) !important; }
+#vehicleEnquiryModal .text-danger { color: #c0392b !important; }
+
+/* Finance band: copy left, costs panel right, points inside the panel. */
+.pl-finband { background: #0b0d11; padding: 6rem 0; border-top: 1px solid rgba(255,255,255,.07); }
+.pl-finband-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 3.5rem; align-items: center; }
+.pl-finband-copy .pl-h2 { margin-bottom: 1rem; }
+.pl-finband-copy p { color: rgba(255,255,255,.62); max-width: 46ch; margin-bottom: 1.6rem; }
+.pl-finband-actions { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.pl-finband-card {
+    background: linear-gradient(180deg, rgba(17,153,224,.16), rgba(17,153,224,.05));
+    border: 1px solid rgba(17,153,224,.35); border-radius: 16px; padding: 1.9rem 2rem;
+}
+.pl-finband-card-label { font-size: .68rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--pl-blue-lt); }
+.pl-finband-figure { display: flex; align-items: baseline; gap: .5rem; margin: .55rem 0 .2rem; }
+.pl-finband-figure strong { font-size: 2.5rem; font-weight: 800; color: #fff; line-height: 1; }
+.pl-finband-figure span { color: rgba(255,255,255,.55); font-size: .95rem; }
+.pl-finband-card em { display: block; font-style: normal; color: rgba(255,255,255,.45); font-size: .8rem; margin-bottom: 1.3rem; }
+.pl-finband-points { list-style: none; margin: 0; padding: 1.2rem 0 0; border-top: 1px solid rgba(255,255,255,.1); display: grid; gap: .6rem; }
+.pl-finband-points li { display: flex; align-items: flex-start; gap: .6rem; color: rgba(255,255,255,.82); font-size: .92rem; }
+.pl-finband-points li i { color: var(--pl-blue); margin-top: .2rem; }
+@media (max-width: 991.98px) { .pl-finband-grid { grid-template-columns: 1fr; gap: 2rem; } .pl-finband { padding: 4rem 0; } }
+
+/* Partners as links. */
+a.pl-partner { text-decoration: none; display: block; transition: border-color .18s, transform .18s; }
+a.pl-partner:hover { border-color: rgba(17,153,224,.55); transform: translateY(-2px); }
+a.pl-partner span::after { content: ""; }
+a.pl-partner .pl-partner-go { color: var(--pl-blue-lt); font-size: .78rem; font-weight: 700; letter-spacing: .04em; display: inline-flex; align-items: center; gap: .35rem; margin-top: .7rem; }
+
+/* Inner-page hero: compact band, heading never pushed down. */
+.pl-pagehero {
+    position: relative; overflow: hidden; background: #0b0d11;
+    min-height: 320px; display: flex; align-items: flex-end;
+    padding: 7.5rem 0 2.6rem; margin-top: 0;
+}
+.pl-pagehero-img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; opacity: .38; filter: saturate(.9);
+}
+.pl-pagehero::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(11,13,17,.94) 0%, rgba(11,13,17,.72) 45%, rgba(11,13,17,.35) 100%);
+}
+.pl-pagehero-inner { position: relative; z-index: 2; }
+.pl-pagehero h1 { color: #fff; font-size: clamp(1.9rem, 3.4vw, 2.9rem); font-weight: 800; line-height: 1.08; margin: 0 0 .5rem; }
+.pl-pagehero p { color: rgba(255,255,255,.66); margin: 0; font-size: 1.02rem; max-width: 60ch; }
+.pl-crumbs { display: flex; gap: .45rem; align-items: center; font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.45); margin-bottom: .9rem; }
+.pl-crumbs a { color: rgba(255,255,255,.75); text-decoration: none; }
+.pl-crumbs a:hover { color: var(--pl-blue-lt); }
+@media (max-width: 767.98px) { .pl-pagehero { min-height: 250px; padding: 6.5rem 0 2rem; } }
+
+/* Finance + warranty page furniture. */
+.pl-sec { padding: 5rem 0; }
+.pl-sec-dark { background: #0b0d11; }
+.pl-sec-white { background: #fff; color: #15171c; }
+.pl-sec-white h2, .pl-sec-white h3 { color: #15171c; }
+.pl-lead { color: rgba(255,255,255,.66); font-size: 1.06rem; max-width: 62ch; }
+.pl-sec-white .pl-lead { color: #55606f; }
+.pl-two { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+@media (max-width: 991.98px) { .pl-two { grid-template-columns: 1fr; gap: 2rem; } .pl-sec { padding: 3.5rem 0; } }
+
+.pl-checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; }
+.pl-checklist li { display: flex; gap: .7rem; align-items: flex-start; color: rgba(255,255,255,.82); }
+.pl-checklist li i { color: var(--pl-blue); margin-top: .25rem; }
+.pl-sec-white .pl-checklist li { color: #3f4956; }
+
+.pl-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.pl-step { background: #14171d; border: 1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 1.7rem; }
+.pl-step-num { font-size: .78rem; font-weight: 800; letter-spacing: .16em; color: var(--pl-blue); display: block; margin-bottom: .7rem; }
+.pl-step h3 { font-size: 1.06rem; font-weight: 700; color: #fff; margin-bottom: .5rem; }
+.pl-step p { color: rgba(255,255,255,.6); font-size: .92rem; margin: 0; }
+@media (max-width: 991.98px) { .pl-steps { grid-template-columns: 1fr; } }
+
+.pl-calc { background: #14171d; border: 1px solid rgba(255,255,255,.09); border-radius: 16px; padding: 2rem; }
+.pl-calc label { display: flex; justify-content: space-between; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.5); font-weight: 700; margin-bottom: .5rem; }
+.pl-calc label span { color: #fff; letter-spacing: 0; text-transform: none; font-size: .95rem; }
+.pl-calc input[type=range] { width: 100%; accent-color: var(--pl-blue); margin-bottom: 1.4rem; }
+.pl-calc-out { border-top: 1px solid rgba(255,255,255,.1); padding-top: 1.4rem; display: grid; gap: .55rem; }
+.pl-calc-out div { display: flex; justify-content: space-between; color: rgba(255,255,255,.6); font-size: .9rem; }
+.pl-calc-out strong { color: #fff; }
+.pl-calc-total { font-size: 2rem; font-weight: 800; color: var(--pl-blue-lt) !important; }
+.pl-fineprint { font-size: .76rem; color: rgba(255,255,255,.42); margin-top: 1rem; }
+
+.pl-example { background: #fff; border: 1px solid #e4e9f1; border-radius: 14px; padding: 1.8rem; color: #3f4956; font-size: .94rem; }
+.pl-example h3 { font-size: 1rem; margin-bottom: .6rem; }
+
+.pl-fmf {
+    background: linear-gradient(135deg, rgba(17,153,224,.14), rgba(47,61,144,.22));
+    border: 1px solid rgba(17,153,224,.32); border-radius: 18px; padding: 2.6rem;
+}
+.pl-fmf h2 { color: #fff; font-size: clamp(1.5rem, 2.6vw, 2.1rem); margin-bottom: .8rem; }
+.pl-fmf p { color: rgba(255,255,255,.7); max-width: 60ch; }
+
+.pl-cover-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.pl-cover-card { border: 1px solid rgba(255,255,255,.1); border-radius: 14px; padding: 1.6rem; background: #14171d; }
+.pl-cover-card h3 { color: #fff; font-size: 1rem; margin-bottom: .5rem; }
+.pl-cover-card p { color: rgba(255,255,255,.58); font-size: .9rem; margin: 0; }
+.pl-cover-card.pl-cover-best { border-color: rgba(17,153,224,.55); background: linear-gradient(180deg, rgba(17,153,224,.14), #14171d); }
+@media (max-width: 991.98px) { .pl-cover-grid { grid-template-columns: 1fr; } }
+
+/* Review cards. */
+.pl-review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.pl-review {
+    background: #14171d; border: 1px solid rgba(255,255,255,.09); border-radius: 14px;
+    padding: 1.8rem; display: flex; flex-direction: column; gap: 1rem;
+}
+.pl-review .pl-stars { color: #f5b301; letter-spacing: .12em; font-size: .92rem; }
+.pl-review p { color: rgba(255,255,255,.8); margin: 0; font-size: .96rem; line-height: 1.6; }
+.pl-review footer { color: rgba(255,255,255,.45); font-size: .82rem; margin-top: auto; }
+.pl-review footer strong { color: #fff; display: block; font-size: .9rem; }
+.pl-sample-note {
+    display: inline-block; font-size: .68rem; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--pl-blue-lt); border: 1px solid rgba(17,153,224,.4); border-radius: 999px; padding: .3rem .7rem;
+}
+@media (max-width: 991.98px) { .pl-review-grid { grid-template-columns: 1fr; } }
+
+/* Footer socials live in .pl-footer-social (not .pl-foot-social). */
+.pl-footer-social { display: flex; gap: .55rem; }
+.pl-footer-social a {
+    background: var(--pl-blue) !important; border: 1px solid var(--pl-blue) !important;
+    color: #fff !important; width: 40px; height: 40px; border-radius: 9px;
+    display: inline-flex; align-items: center; justify-content: center;
+}
+.pl-footer-social a i { color: #fff !important; font-size: 1rem; }
+.pl-footer-social a:hover { background: var(--pl-blue-d) !important; border-color: var(--pl-blue-d) !important; }
+.pl-footer-social a:hover i { color: #fff !important; }
+
+/* Keep section-head actions clear of the floating contact rail. */
+@media (min-width: 992px) { .pl-section-head { padding-right: 60px; } }
+
+/* The floating rail is a phone pattern; on desktop the header already carries
+   phone and WhatsApp, and the rail sat on top of cards and buttons. */
+@media (min-width: 992px) {
+    #fixed-btns { display: none !important; }
+    .pl-section-head { padding-right: 0; }
+    .pl-partner-grid { padding-right: 0; }
+}
+
+/* Sell-your-car: CTA strip directly under the compact hero. */
+.pl-sell-cta-strip { background: #0b0d11; border-bottom: 1px solid rgba(255,255,255,.07); padding: 1.1rem 0; }
+.pl-sell-cta-strip .container { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem; }
+.pl-sell-cta-strip span { color: rgba(255,255,255,.55); font-size: .92rem; }
+.pl-sell-cta-strip span a { color: #fff; font-weight: 700; text-decoration: none; }
+.pl-sell-cta-strip span a:hover { color: var(--pl-blue-lt); }
+
+/* VDP: kill the dead space between the price block and the spec boxes. */
+#aside .vehicle-price { margin-bottom: .4rem !important; }
+#aside .vdp-specs { margin-top: .2rem !important; }
+#aside .btn-finance { background: #fff; border-color: #fff; color: var(--pl-ink); }
+#aside .btn-finance:hover { background: var(--pl-blue-lt); border-color: var(--pl-blue-lt); color: var(--pl-ink); }
+#aside .btn-outline-primary {
+    background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.2); color: #fff;
+}
+#aside .btn-outline-primary:hover { background: #fff; color: var(--pl-ink); border-color: #fff; }
+#aside .btn-outline-secondary { background: transparent; border-color: rgba(255,255,255,.25); color: rgba(255,255,255,.85); }
+
+/* Partner cards: name on its own line, note under it, link at the bottom. */
+.pl-partner strong, a.pl-partner strong { display: block; color: #fff; font-size: 1.02rem; font-weight: 700; margin-bottom: .4rem; letter-spacing: 0; }
+.pl-partner span, a.pl-partner span { display: block; color: rgba(255,255,255,.55); font-size: .88rem; line-height: 1.55; }
+a.pl-partner .pl-partner-go { display: inline-flex; margin-top: .9rem; color: var(--pl-blue-lt) !important; font-size: .78rem; font-weight: 700; letter-spacing: .04em; }
+a.pl-partner:hover .pl-partner-go { color: #fff !important; }
+.pl-partner { display: flex; flex-direction: column; }
+
+/* Partners: everything left-aligned inside the card. */
+.pl-partner, a.pl-partner { text-align: left; align-items: flex-start; justify-content: flex-start; }
+a.pl-partner strong { text-align: left; }
+a.pl-partner .pl-partner-go { align-self: flex-start; }
