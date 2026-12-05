@@ -1853,3 +1853,7 @@ input[type="text"], input[type="email"], input[type="tel"], input[type="number"]
 
 /* The fixed header must not ghost page content through it when scrolled. */
 .pl-head { background: #0b0d11 !important; backdrop-filter: none !important; }
+
+/* Four partners: 4-up on desktop, 2-up on tablet. */
+.pl-partner-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1199.98px) { .pl-partner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
