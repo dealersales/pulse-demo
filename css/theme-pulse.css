@@ -1340,3 +1340,6 @@ input[type="text"], input[type="email"], input[type="tel"], input[type="number"]
 .form-control::placeholder { color: rgba(255, 255, 255, .38) !important; }
 .form-label, label { color: rgba(255, 255, 255, .62); }
 .input-group-text { background: #20242b; border-color: var(--pl-line-strong); color: #fff; }
+
+/* Floating contact stack sits at the right edge — keep hero CTAs clear of it. */
+@media (min-width: 992px) { .pl-hero-inner { padding-right: 64px; } }
