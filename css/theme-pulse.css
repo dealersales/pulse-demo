@@ -1842,3 +1842,11 @@ input[type="text"], input[type="email"], input[type="tel"], input[type="number"]
     .pl-field-sm select { font-size: .82rem; }
     .pl-filtercard { padding: 1rem .9rem .9rem; }
 }
+
+/* Phone CTA in the blue band: fill it so the number is unmistakable. */
+.pl-footer-cta .pl-btn-outline-light {
+    background: rgba(255,255,255,.16) !important;
+    border-color: rgba(255,255,255,.65) !important;
+    color: #fff !important;
+    font-weight: 800;
+}
