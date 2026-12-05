@@ -1804,3 +1804,26 @@ input[type="text"], input[type="email"], input[type="tel"], input[type="number"]
 #aside .btn-primary-l:hover, #aside .btn-primary:hover { background: #fff; color: var(--pl-ink); border-color: #fff; }
 #aside .btn-chat, #aside .btn-whatsapp { background: #1f8f5f; border-color: #1f8f5f; color: #fff; }
 #aside .btn-chat:hover, #aside .btn-whatsapp:hover { background: #177049; border-color: #177049; color: #fff; }
+
+/* Travel landmarks read as chips, not a table with a hole in the middle. */
+.pl-visit-travel { display: flex; flex-wrap: wrap; gap: .6rem; border-top: 1px solid rgba(255,255,255,.09); }
+.pl-visit-travel li {
+    display: inline-flex; align-items: center; gap: .5rem; margin-top: 1rem;
+    background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.1);
+    border-radius: 999px; padding: .48rem .9rem; font-size: .85rem;
+}
+.pl-visit-travel span { color: var(--pl-blue-lt); font-weight: 700; }
+.pl-visit-travel strong { font-weight: 600; color: rgba(255,255,255,.85); }
+
+/* Footer blue band: keep both buttons legible on blue. */
+.pl-footer-cta .pl-btn-outline-light,
+.pl-footer-cta .pl-btn-outline-light:link,
+.pl-footer-cta .pl-btn-outline-light:visited,
+.pl-footer-cta .pl-btn-outline-light i { color: #fff !important; }
+.pl-footer-cta .pl-btn-outline-light:hover { background: #fff; color: var(--pl-ink) !important; }
+.pl-footer-cta .pl-btn-outline-light:hover i { color: var(--pl-ink) !important; }
+
+/* A little less air between bands. */
+.pl-types { padding: 4rem 0; }
+.pl-instock { padding: 4.5rem 0; }
+.pl-welcome { padding: 5.5rem 0 4.5rem; }
