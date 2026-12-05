@@ -1850,3 +1850,6 @@ input[type="text"], input[type="email"], input[type="tel"], input[type="number"]
     color: #fff !important;
     font-weight: 800;
 }
+
+/* The fixed header must not ghost page content through it when scrolled. */
+.pl-head { background: #0b0d11 !important; backdrop-filter: none !important; }
