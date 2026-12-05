@@ -1827,3 +1827,18 @@ input[type="text"], input[type="email"], input[type="tel"], input[type="number"]
 .pl-types { padding: 4rem 0; }
 .pl-instock { padding: 4.5rem 0; }
 .pl-welcome { padding: 5.5rem 0 4.5rem; }
+
+/* Parkside's mobile sticky bar was a white slab on the dark skin. */
+#fixed-mobile-btns {
+    background: #0b0d11 !important; border-top: 1px solid rgba(255,255,255,.1) !important;
+    color: #fff !important;
+}
+#fixed-mobile-btns a, #fixed-mobile-btns small { color: #fff !important; text-decoration: none; }
+#fixed-mobile-btns a:hover, #fixed-mobile-btns a:hover small { color: var(--pl-blue-lt) !important; }
+
+/* Narrow screens: keep filter values readable, not clipped. */
+@media (max-width: 575.98px) {
+    .pl-field select { font-size: .88rem; padding-right: 1.5rem; }
+    .pl-field-sm select { font-size: .82rem; }
+    .pl-filtercard { padding: 1rem .9rem .9rem; }
+}
