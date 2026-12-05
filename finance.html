@@ -32,7 +32,7 @@
     <link href="css/style.css?v=1796402970" rel="stylesheet">
     <link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat-800-latin.woff2" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat-400-latin.woff2" crossorigin>
-    <link href="css/theme-pulse.css?v=1796483190" rel="stylesheet">
+    <link href="css/theme-pulse.css?v=1796490752" rel="stylesheet">
     <!-- Font Awesome (core + solid + brands only) -->
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css" onload="this.rel='stylesheet'">
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/solid.min.css" onload="this.rel='stylesheet'">
@@ -222,7 +222,7 @@
 </div>
 
 <main id="page-main">
-<section class="pl-pagehero"><img class="pl-pagehero-img" src="assets/img/hero/webp/hero-7-1920.webp" srcset="assets/img/hero/webp/hero-7-1920.webp 1920w, /assets/img/hero/webp/hero-7-1280.webp 1280w" sizes="100vw" width="1920" height="800" alt="" loading="eager"><div class="container pl-pagehero-inner"><nav class="pl-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span>Car finance</span></nav><h1>Car finance</h1><p>Arranged through Carki, with Forward Motor Finance for poor credit — Sheffield</p></div></section>
+<section class="pl-pagehero"><img class="pl-pagehero-img" src="assets/img/hero/webp/hero-7-1920.webp" srcset="assets/img/hero/webp/hero-7-1920.webp 1920w, /assets/img/hero/webp/hero-7-1280.webp 1280w" sizes="100vw" width="1920" height="800" alt="" loading="eager"><div class="container pl-pagehero-inner"><nav class="pl-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span>Car finance</span></nav><h1>Car finance</h1><p>Arranged through Carki or Forward Motor Finance — Sheffield</p></div></section>
 <!-- Straight answer -->
 <section class="pl-sec pl-sec-dark">
     <div class="container">
@@ -286,26 +286,23 @@
         <div class="pl-two" style="align-items:center">
             <div>
                 <span class="pl-eyebrow"><span class="pl-dash"></span>Payment calculator</span>
-                <h2 class="pl-h2">What would it cost a month?</h2>
-                <p class="pl-lead">Move the sliders for a rough monthly figure. This is our own illustration at 19.9% APR, the representative rate — it is not a quote, and the rate you are offered depends on your circumstances.</p>
-                <p class="pl-fineprint">Illustration only, at 19.9% APR over the term shown. Finance is subject to status and affordability. Applicants must be 18 or over and a UK resident. Guarantees and indemnities may be required.</p>
+                <h2 class="pl-h2">Work the month out before you commit</h2>
+                <p class="pl-lead">The calculator belongs to Carki — the broker we introduce you to — and it is the same one their team uses. Put in a price, a term and a deposit and it comes back with a monthly figure, the total cost of credit and the amount repayable, before anyone runs a credit check.</p>
+                <p class="pl-lead">Rates start from 7.9% APR. What you are actually offered depends on your circumstances and, in the end, on a lender's decision.</p>
+                <p class="pl-fineprint">Finance is subject to status and affordability. Applicants must be 18 or over and a UK resident. Guarantees and indemnities may be required.</p>
             </div>
             <div class="pl-calc">
-                <div id="plCalc">
-                    <label for="calcPrice">Cash price <span id="calcPriceOut">£12,995</span></label>
-                    <input type="range" id="calcPrice" min="3000" max="45000" step="500" value="12995">
-                    <label for="calcDeposit">Deposit <span id="calcDepositOut">£0</span></label>
-                    <input type="range" id="calcDeposit" min="0" max="10000" step="100" value="0">
-                    <label for="calcTerm">Term <span id="calcTermOut">48 months</span></label>
-                    <input type="range" id="calcTerm" min="24" max="60" step="12" value="48">
-                    <div class="pl-calc-out">
-                        <div><span>Monthly payment</span><strong class="pl-calc-total" id="calcMonthly">£—</strong></div>
-                        <div><span>Amount of credit</span><strong id="calcCredit">£—</strong></div>
-                        <div><span>Total amount payable</span><strong id="calcTotal">£—</strong></div>
-                        <div><span>Representative APR</span><strong>19.9%</strong></div>
-                    </div>
-                    <a class="pl-btn-solid" style="width:100%;justify-content:center;margin-top:1.3rem" href="https://www.carki.co.uk/" target="_blank" rel="noopener">Get a real quote</a>
-                </div>
+                <span class="pl-finband-card-label">Carki representative example</span>
+                <ul class="pl-checklist" style="margin:1.1rem 0 0">
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>Borrowing <strong>£6,500</strong> over 60 months</li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>Representative APR <strong>21.9%</strong> (fixed)</li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>Deposit <strong>£0.00</strong></li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>£172.09</strong> a month, 60 payments</li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>Total cost of credit <strong>£3,825.40</strong></li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>Total amount payable <strong>£10,325.40</strong></li>
+                </ul>
+                <a class="pl-btn-solid" style="width:100%;justify-content:center;margin-top:1.4rem" href="https://www.carki.co.uk/car-finance-calculator" target="_blank" rel="noopener"><i class="fa-solid fa-calculator" aria-hidden="true"></i>Open the Carki calculator</a>
+                <p class="pl-fineprint" style="margin-top:.9rem">Rates from 7.9% APR. The exact rate you will be offered will be based on your circumstances, subject to status. Example as published by Carki.</p>
             </div>
         </div>
     </div>
@@ -316,9 +313,9 @@
     <div class="container">
         <div class="pl-two">
             <div>
-                <span class="pl-eyebrow" style="color:#1199e0"><span class="pl-dash"></span>Representative example</span>
+                <span class="pl-eyebrow pl-eyebrow-light"><span class="pl-dash"></span>Representative example</span>
                 <h2 style="font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:1rem">The figures, written down</h2>
-                                <div class="pl-example"><p class="mb-1"><b>We are a credit broker, not a lender.</b> Rates from 10.4% APR. Representative example:</p><p class="mb-0"><small>Cash price £12,995.00, deposit £1,299.50, total amount of credit £11,695.50, 60 monthly payments of £298.82, total amount payable £19,228.46, representative 19.9% APR. Finance is subject to status and affordability. Applicants must be 18 or over and a UK resident. Guarantees and indemnities may be required.</small></p></div>
+                                <div class="pl-example"><p class="mb-1"><b>We are a credit broker, not a lender.</b> Rates from 7.9% APR. Representative example:</p><p class="mb-0"><small>Cash price £6,500.00, deposit £650.00, total amount of credit £5,850.00, 60 monthly payments of £154.88, total amount payable £9,942.99, representative 21.9% APR. Finance is subject to status and affordability. Applicants must be 18 or over and a UK resident. Guarantees and indemnities may be required.</small></p></div>
                             </div>
             <div>
                 <h2 style="font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:1rem">We are a credit broker, not a lender</h2>
@@ -446,7 +443,7 @@
     var price = document.getElementById('calcPrice');
     if (!price) return;
     var dep = document.getElementById('calcDeposit'), term = document.getElementById('calcTerm');
-    var apr = 19.9 / 100;
+    var apr = 21.9 / 100;
     var fmt = function (n) { return '£' + Math.round(n).toLocaleString('en-GB'); };
     function calc() {
         var p = +price.value, d = +dep.value, n = +term.value;
@@ -488,7 +485,7 @@
                         <img src="assets/logo.png" alt="Pulse Motor Company" width="400" height="120" loading="lazy">
                     </a>
                     <p class="pl-footer-blurb">Used cars in Sheffield, priced honestly and ready to drive away.</p>
-                    <p class="pl-footer-open is-open">Open now</p>
+                    <p class="pl-footer-open">Closed now</p>
                     <div class="pl-footer-social">
                         <a href="https://wa.me/441144960142" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>                        <a href="https://www.facebook.com/pulsemotorcompany" target="_blank" rel="me noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
                         <a href="https://www.instagram.com/pulsemotorcompany/" target="_blank" rel="me noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>

@@ -105,8 +105,18 @@ h1, h2, h3, h4, h5, h6,
     font-weight: 800;
     letter-spacing: -.015em;
     line-height: 1.12;
-    color: var(--pl-ink);
+    color: inherit;
 }
+
+/* never let a heading inherit the page ink on a dark page: light sections opt in */
+body.Page h1, body.Page h2, body.Page h3, body.Page h4, body.Page h5, body.Page h6 { color: #f7f9fc; }
+#aside h1, #aside h2, #aside h3, #aside h4, #aside h5, #aside h6,
+.text-bg-light h1, .text-bg-light h2, .text-bg-light h3, .text-bg-light h4,
+.text-bg-card h1, .text-bg-card h2, .text-bg-card h3, .text-bg-card h4,
+.text-bg-white h1, .text-bg-white h2, .text-bg-white h3, .text-bg-white h4,
+.pl-sec-light h1, .pl-sec-light h2, .pl-sec-light h3, .pl-sec-light h4,
+.pl-band-light h1, .pl-band-light h2, .pl-band-light h3, .pl-band-light h4,
+.pl-band-tint h1, .pl-band-tint h2, .pl-band-tint h3, .pl-band-tint h4 { color: #14161a; }
 
 h1, .h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); }
 h2, .h2 { font-size: clamp(1.6rem, 3vw, 2.35rem); }
@@ -2078,3 +2088,170 @@ a.pl-partner .pl-partner-go { align-self: flex-start; }
 #vehicleEnquiryModal .modal-header, .modal .modal-header { background: #fff !important; color: #15171c !important; }
 #vehicleEnquiryModal .modal-title, .modal .modal-title { color: #15171c !important; }
 #vehicleEnquiryModal .form-check-label { color: #5a6373 !important; text-transform: none; letter-spacing: 0; font-weight: 500; }
+/* ============================================================
+   Round 5 — VDP button colours, contrast fixes, navy accent
+   ============================================================ */
+
+/* The "nice blue" is the navy already behind the open FAQ row. */
+.pl-eyebrow-light,
+.pl-eyebrow-light .pl-dash { color: var(--pl-navy) !important; }
+.pl-eyebrow-light .pl-dash { background: var(--pl-navy) !important; }
+
+/* --- VDP: the title block was inheriting the light-section heading colour,
+       so the h1 rendered near-black on the dark price panel. --- */
+#aside h1,
+#aside h2,
+#aside h3,
+#aside .price,
+#aside .price a { color: #fff !important; }
+#aside .monthly,
+#aside .monthly a { color: var(--pl-blue-lt) !important; }
+#aside .price text { fill: currentColor; }
+
+/* --- VDP call to action colours: finance black, part exchange blue --- */
+#aside .btn-finance {
+    background: #0b0d11 !important;
+    border: 1px solid #2b3140 !important;
+    color: #fff !important;
+}
+#aside .btn-finance:hover,
+#aside .btn-finance:focus-visible {
+    background: #171a20 !important;
+    border-color: #3a4254 !important;
+    color: #fff !important;
+}
+#aside .btn-exchange {
+    background: var(--pl-blue) !important;
+    border: 1px solid var(--pl-blue) !important;
+    color: #fff !important;
+}
+#aside .btn-exchange:hover,
+#aside .btn-exchange:focus-visible {
+    background: var(--pl-blue-d) !important;
+    border-color: var(--pl-blue-d) !important;
+    color: #fff !important;
+}
+
+/* --- the CTA that sits inside the Apply for Finance panel --- */
+.btn-finance-vdp {
+    background: #0b0d11;
+    border: 1px solid #0b0d11;
+    color: #fff;
+    font-weight: 700;
+    padding: .8rem 1.1rem;
+}
+.btn-finance-vdp:hover,
+.btn-finance-vdp:focus-visible { background: #171a20; border-color: #171a20; color: #fff; }
+
+/* --- sell your car: <legend> was browser-default black on the dark panel --- */
+fieldset legend,
+.pl-form legend {
+    color: var(--pl-blue-lt) !important;
+    font-weight: 700;
+}
+
+/* --- homepage finance band: heading and body copy, no orphan figure --- */
+.pl-finband-card h3 { font-size: 1.12rem; line-height: 1.35; margin: .5rem 0 .55rem; color: #fff; }
+.pl-finband-card > p { font-size: .92rem; line-height: 1.65; color: rgba(255, 255, 255, .72); margin: 0 0 1rem; }
+
+/* --- warranty: highlight the top level of cover in the accent navy --- */
+.pl-step.pl-step-best {
+    border-color: rgba(47, 61, 144, .8) !important;
+    background: linear-gradient(180deg, rgba(47, 61, 144, .3), #12141a) !important;
+}
+
+/* --- keep the warranty/finance sections tight; the page had long dead gaps --- */
+.pl-sec { padding-block: 3rem; }
+@media (min-width: 992px) { .pl-sec { padding-block: 3.4rem; } }
+
+/* --- panels that were a one-off azure gradient, now the FAQ navy --- */
+.pl-finband-card {
+    background: linear-gradient(180deg, rgba(47, 61, 144, .38), rgba(47, 61, 144, .10)) !important;
+    border-color: rgba(47, 61, 144, .62) !important;
+}
+.pl-fmf {
+    background: linear-gradient(135deg, rgba(47, 61, 144, .44), rgba(47, 61, 144, .16)) !important;
+    border-color: rgba(47, 61, 144, .62) !important;
+}
+.pl-sample-note { color: #aab7ef !important; border-color: rgba(47, 61, 144, .62) !important; }
+
+/* --- round 5: tighten the wide gaps --- */
+.pl-finband { padding: 4rem 0; }
+.pl-finband-grid { gap: 2.4rem; }
+.pl-partners { padding-block: 3rem; }
+.pl-reviews, .pl-visitband { padding-block: 3rem; }
+
+/* --- round 5: light sections opt back in to ink, dark pages get light links --- */
+.pl-sec-white h1, .pl-sec-white h2, .pl-sec-white h3, .pl-sec-white h4,
+.pl-sec-tint h1, .pl-sec-tint h2, .pl-sec-tint h3, .pl-sec-tint h4 { color: #14161a; }
+body.Page a:not(.btn) { color: #8fd0f5; }
+#aside a:not(.btn), .pl-sec-white a:not(.btn), .pl-sec-tint a:not(.btn),
+.text-bg-light a:not(.btn), .text-bg-card a:not(.btn), .text-bg-white a:not(.btn),
+.pl-band-light a:not(.btn), .pl-band-tint a:not(.btn) { color: #0b6a9e; }
+a.btn-outline-primary { color: #f7f9fc !important; border-color: rgba(255, 255, 255, .38) !important; }
+a.btn-outline-primary:hover { background: #f7f9fc !important; color: #14161a !important; }
+/* small print and meta need more than 40% white to read */
+.pl-fineprint { color: rgba(255, 255, 255, .62) !important; }
+.pl-card-meta { color: rgba(255, 255, 255, .58) !important; }
+footer p, footer span, .pl-foot-legal, .pl-foot-copy { color: rgba(255, 255, 255, .58) !important; }
+span.pl-eyebrow { color: #fff; }
+
+/* --- round 5: link colour only for bare text links, never for buttons --- */
+body.Page a:not(.btn) { color: inherit; }
+body.Page a:not([class]) { color: #8fd0f5; }
+#aside a:not(.btn):not([class]), .pl-sec-white a:not([class]), .pl-sec-tint a:not([class]),
+.text-bg-light a:not([class]), .text-bg-card a:not([class]), .text-bg-white a:not([class]),
+.pl-band-light a:not([class]), .pl-band-tint a:not([class]) { color: #0b6a9e; }
+/* legacy light blocks on a dark page */
+.bg-white h1, .bg-white h2, .bg-white h3, .bg-white h4,
+.bg-light h1, .bg-light h2, .bg-light h3, .bg-light h4 { color: #14161a !important; }
+.bg-white a:not(.btn):not([class]), .bg-light a:not(.btn):not([class]) { color: #0b6a9e !important; }
+span.pl-eyebrow { color: #fff !important; }
+a.pl-btn-outline-light:hover, a.pl-btn-outline-light:focus { background: #1c7fbf !important; border-color: #1c7fbf !important; }
+
+/* ============================================================
+   Round 5 — final contrast pass (text never matches its background)
+   ============================================================ */
+body.Page .text-bg-light h1, body.Page .text-bg-light h2, body.Page .text-bg-light h3, body.Page .text-bg-light h4,
+body.Page .text-bg-card h1,  body.Page .text-bg-card h2,  body.Page .text-bg-card h3,  body.Page .text-bg-card h4,
+body.Page .text-bg-white h1, body.Page .text-bg-white h2, body.Page .text-bg-white h3, body.Page .text-bg-white h4,
+body.Page .pl-sec-white h1,  body.Page .pl-sec-white h2,  body.Page .pl-sec-white h3,  body.Page .pl-sec-white h4,
+body.Page .pl-sec-tint h1,   body.Page .pl-sec-tint h2,   body.Page .pl-sec-tint h3,   body.Page .pl-sec-tint h4,
+body.Page .pl-band-light h1, body.Page .pl-band-light h2, body.Page .pl-band-light h3, body.Page .pl-band-light h4,
+body.Page .pl-band-tint h1,  body.Page .pl-band-tint h2,  body.Page .pl-band-tint h3,  body.Page .pl-band-tint h4,
+body.Page #aside h1, body.Page #aside h2, body.Page #aside h3, body.Page #aside h4 { color: #14161a; }
+
+/* pale azure tint sections keep ink headings */
+.text-bg-primary-l h1, .text-bg-primary-l h2, .text-bg-primary-l h3,
+.text-bg-primary-l h4, .text-bg-primary-l h5 { color: #14161a !important; }
+.text-bg-primary-l p, .text-bg-primary-l li, .text-bg-primary-l span:not([class]) { color: #2b3038 !important; }
+
+/* solid azure panels: everything on them is white */
+.text-bg-primary h1, .text-bg-primary h2, .text-bg-primary h3, .text-bg-primary h4,
+.text-bg-primary p, .text-bg-primary span, .text-bg-primary a:not(.btn) { color: #fff !important; }
+
+/* accordions follow their section, not the page */
+.accordion-body { color: rgba(255, 255, 255, .82); }
+.accordion-button { color: #f7f9fc; }
+body.Page .pl-sec-white .accordion-body, body.Page .pl-sec-tint .accordion-body,
+body.Page .text-bg-light .accordion-body, body.Page .text-bg-card .accordion-body,
+body.Page .text-bg-white .accordion-body, body.Page .pl-band-light .accordion-body,
+body.Page .pl-band-tint .accordion-body { color: #3c4450; }
+body.Page .pl-sec-white .accordion-button, body.Page .text-bg-light .accordion-button,
+body.Page .text-bg-card .accordion-button, body.Page .pl-band-light .accordion-button { color: #14161a; }
+
+.pl-eyebrow-light { color: #2f3d90 !important; }
+.pl-btn-solid, a.pl-btn-solid { color: #fff !important; }
+
+/* open accordion row: navy background needs white text */
+.accordion-button:not(.collapsed) { color: #fff !important; }
+span.pl-eyebrow.pl-eyebrow-light { color: #2f3d90 !important; }
+a.pl-btn-outline-light { background: #1c7fbf !important; border-color: #1c7fbf !important; color: #fff !important; }
+a.pl-btn-outline-light:hover, a.pl-btn-outline-light:focus { background: #16689c !important; border-color: #16689c !important; }
+.text-bg-primary-l a:not(.btn) { color: #0b6a9e !important; }
+#vehicle-tab { color: #0b6a9e !important; }
+a.btn.btn-whatsapp { background: #17784f !important; border-color: #17784f !important; }
+
+header a.pl-btn-outline-light, .header-c a.pl-btn-outline-light { background: #1c7fbf !important; border-color: #1c7fbf !important; color: #fff !important; }
+header a.pl-btn-outline-light:hover { background: #16689c !important; border-color: #16689c !important; }
+body.Page .bg-white a, body.Page .bg-light a, body.Page .text-bg-primary-l a { color: #0b6a9e !important; }
