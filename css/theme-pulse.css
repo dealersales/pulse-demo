@@ -2073,3 +2073,8 @@ a.pl-partner:hover .pl-partner-go { color: #fff !important; }
 .pl-partner, a.pl-partner { text-align: left; align-items: flex-start; justify-content: flex-start; }
 a.pl-partner strong { text-align: left; }
 a.pl-partner .pl-partner-go { align-self: flex-start; }
+
+/* Modal header was still sitting on the dark theme's bar. */
+#vehicleEnquiryModal .modal-header, .modal .modal-header { background: #fff !important; color: #15171c !important; }
+#vehicleEnquiryModal .modal-title, .modal .modal-title { color: #15171c !important; }
+#vehicleEnquiryModal .form-check-label { color: #5a6373 !important; text-transform: none; letter-spacing: 0; font-weight: 500; }
